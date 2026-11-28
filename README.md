@@ -27,7 +27,7 @@ Le [mode express ou accompagné](MODES.md) adapte la longueur des explications e
 
 ## État des preuves
 
-La structure, les copies de Skills et la création d'un projet sont contrôlées automatiquement. Un scénario technique est documenté dans [TEST-ACCEPTATION.md](TEST-ACCEPTATION.md). La découverte des Skills et l'expérience réelle d'un débutant dépendent encore de l'assistant utilisé : [l'essai personnel du démarrage](ESSAI-DEBUTANT.md) reste nécessaire avant de déclarer le parcours pleinement validé. Les tests Playwright multi-navigateurs précédemment tentés dans l'environnement de développement restent non vérifiés.
+La structure, les copies de Skills et la création d'un projet sont contrôlées automatiquement. Le [test d'acceptation](TEST-ACCEPTATION.md) décrit l'essai technique et les six contrôles Playwright réussis sur l'exemple fictif avec Chromium, Firefox et WebKit, en formats ordinateur et mobile. Leur exécution est [consultable sur GitHub Actions](https://github.com/Housseinhaj/framework-projets-ia/actions/runs/46175826165). Les navigateurs restent bloqués au lancement dans l'environnement local Mac utilisé pour le premier essai. La découverte des Skills et l'expérience réelle d'un débutant dépendent encore de l'assistant utilisé : [l'essai personnel du démarrage](ESSAI-DEBUTANT.md) reste nécessaire avant de déclarer le parcours pleinement validé.
 
 ## Sources et licence
 
