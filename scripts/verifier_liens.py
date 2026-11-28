@@ -9,7 +9,7 @@ from urllib.parse import unquote
 root = Path(__file__).resolve().parents[1]
 errors = []
 for page in root.rglob("*.md"):
-    if ".git" in page.parts:
+    if {".git", "node_modules", "test-results", "playwright-report"}.intersection(page.relative_to(root).parts):
         continue
     for target in re.findall(r"\]\(([^)]+)\)", page.read_text(encoding="utf-8")):
         target = target.split("#", 1)[0].split("?", 1)[0]
