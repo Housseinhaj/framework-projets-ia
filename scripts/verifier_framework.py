@@ -14,6 +14,7 @@ REQUIRED = (
     "AGENTS.md",
     "CLAUDE.md",
     "COMMENCER-ICI.md",
+    "ESSAI-DEBUTANT.md",
     "MODES.md",
     "README.md",
     "PARCOURS-UNIVERSEL.md",
@@ -105,7 +106,7 @@ def main() -> int:
         for error in errors:
             print("ERREUR :", error)
         return 1
-    print("OK : structure, Skills, exclusions et archive contrôlés")
+    print("OK : structure, Skills et exclusions contrôlés" + (" ; archive contrôlée" if args.archive else ""))
     return 0
 
 

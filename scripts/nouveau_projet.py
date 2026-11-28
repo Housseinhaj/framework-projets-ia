@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Copie un atelier vierge dans un nouveau dossier, sans écraser l'existant."""
+"""Copie le framework dans un nouveau dossier, sans écraser l'existant."""
 
 from __future__ import annotations
 
@@ -10,7 +10,7 @@ import sys
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Créer un nouveau projet depuis l'Atelier Web Adaptatif")
+    parser = argparse.ArgumentParser(description="Créer un nouveau projet depuis Framework Projets IA")
     parser.add_argument("destination", type=Path, help="Dossier à créer ; il ne doit pas exister")
     parser.add_argument("--dry-run", action="store_true", help="Afficher l'action sans écrire")
     args = parser.parse_args()

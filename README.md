@@ -4,12 +4,12 @@ Un guide en français pour créer ou reprendre un site, une application privée 
 
 ## Commencer
 
-1. Sur cette page GitHub, clique **Use this template** puis **Create a new repository**. Le nouveau dépôt est à toi : ton travail ne modifie pas ce modèle.
+1. Sur cette page GitHub, clique **Use this template** (« Utiliser ce modèle »), puis **Create a new repository** (« Créer un dépôt »). Le nouveau dépôt est à toi : ton travail ne modifie pas ce modèle. C'est le chemin conseillé si tu veux ton propre dépôt GitHub.
 2. Ouvre ton nouveau dépôt dans ton assistant IA. Si tu ne sais pas comment le récupérer sur ton ordinateur, donne son lien à l'assistant et demande-lui de t'aider à l'ouvrir.
 3. Tape `/start`. Si la commande n'est pas reconnue, écris : **« Lis `AGENTS.md`, `COMMENCER-ICI.md` et `.agents/skills/start/SKILL.md`. Guide-moi une étape à la fois. »**
 4. La première question distingue **idée neuve**, **code existant**, **application à étudier avec les droits nécessaires** et **« je ne sais pas »**. L'assistant propose ensuite un mode express ou accompagné, explique pourquoi et te laisse confirmer.
 
-Pour un projet local sans nouveau dépôt GitHub, tu peux cloner ce modèle puis demander à l'assistant de créer une copie avec `python3 scripts/nouveau_projet.py /chemin/vers/nouveau-projet`. Le script refuse un dossier existant et ne copie ni `.git`, ni mémoire personnelle, ni vrai `.env`.
+Pour un projet local **sans nouveau dépôt GitHub**, tu peux cloner ou télécharger ce modèle, puis demander à l'assistant de créer une copie avec `python3 scripts/nouveau_projet.py /chemin/vers/nouveau-projet`. Utilise l'une de ces deux voies pour commencer ; ne lance pas le script de copie dans un dépôt créé avec **Use this template**. Le script refuse un dossier existant et ne copie ni `.git`, ni mémoire personnelle, ni vrai `.env`.
 
 ## Comment il t'accompagne
 
@@ -27,7 +27,7 @@ Le [mode express ou accompagné](MODES.md) adapte la longueur des explications e
 
 ## État des preuves
 
-La structure et la copie d'un projet ont été vérifiées automatiquement. Un scénario technique de bout en bout est documenté dans [TEST-ACCEPTATION.md](TEST-ACCEPTATION.md). La découverte des Skills et l'expérience réelle d'un débutant dépendent encore de l'assistant utilisé : l'essai personnel du mainteneur reste nécessaire avant de déclarer le parcours pleinement validé. Les tests Playwright multi-navigateurs précédemment tentés dans l'environnement de développement restent non vérifiés.
+La structure, les copies de Skills et la création d'un projet sont contrôlées automatiquement. Un scénario technique est documenté dans [TEST-ACCEPTATION.md](TEST-ACCEPTATION.md). La découverte des Skills et l'expérience réelle d'un débutant dépendent encore de l'assistant utilisé : [l'essai personnel du démarrage](ESSAI-DEBUTANT.md) reste nécessaire avant de déclarer le parcours pleinement validé. Les tests Playwright multi-navigateurs précédemment tentés dans l'environnement de développement restent non vérifiés.
 
 ## Sources et licence
 

@@ -4,9 +4,9 @@
 
 ## 1. Récupère le framework
 
-Ouvre le [dépôt GitHub du framework](https://github.com/Housseinhaj/framework-projets-ia). Si ton compte a accès au dépôt, demande à ton assistant : « Récupère ce dépôt dans un nouveau dossier sur mon ordinateur, ouvre-le et lis `COMMENCER-ICI.md`. Explique-moi chaque action avant de la faire. » Ce dépôt est public et utilisable comme modèle GitHub. Ne copie jamais un projet personnel ou un secret dans le dépôt modèle.
+Ouvre le [dépôt GitHub du framework](https://github.com/Housseinhaj/framework-projets-ia). Le chemin conseillé est **Use this template** (« Utiliser ce modèle ») → **Create a new repository** (« Créer un dépôt ») : cela crée ton propre dépôt, séparé du modèle. Demande ensuite à ton assistant : « Aide-moi à ouvrir mon nouveau dépôt et lis `COMMENCER-ICI.md`. Explique-moi chaque action avant de la faire. » Ne copie jamais un projet personnel ou un secret dans le dépôt modèle.
 
-Tu peux aussi télécharger une archive du dépôt depuis GitHub et ouvrir son dossier extrait dans ton assistant. Garde l'original comme modèle, puis crée une copie de travail pour chaque nouveau projet.
+Si tu ne veux pas créer de dépôt GitHub, tu peux cloner ou télécharger une archive du modèle. Garde l'original intact, puis crée une copie locale avec le script de l'étape 3. **Choisis une seule voie : dépôt créé avec le bouton GitHub ou copie locale par script.**
 
 ## 2. Choisis ton point de départ
 
@@ -22,9 +22,9 @@ Si tu ne sais pas dans quelle ligne te placer, ouvre le dossier du projet et dis
 
 La première question de `start` inclut aussi « je ne sais pas » : **« Pars-tu de zéro, d’un projet dont tu as le code, d’une application à étudier avec les droits nécessaires, ou tu ne sais pas encore ? »** L’assistant demande ensuite une seule information manquante à la fois. Si tu ne comprends pas sa question, dis « Explique-moi avec un exemple ».
 
-## 3. Pour un nouveau projet, prépare la copie
+## 3. Seulement si tu as choisi la voie locale, prépare la copie
 
-Garde ce dossier maître intact. Dans un terminal ouvert ici, demande à l'assistant d'expliquer puis de lancer :
+Si tu as utilisé **Use this template**, passe directement à l'étape 4 dans ton nouveau dépôt. Sinon, garde ce dossier maître intact. Dans un terminal ouvert ici, demande à l'assistant d'expliquer puis de lancer :
 
 ```sh
 python3 scripts/nouveau_projet.py "/chemin/vers/mon-projet"
@@ -38,7 +38,7 @@ Dans Claude Code ou OpenCode, essaie `/start`. Dans Codex, sélectionne le Skill
 
 > Lis `AGENTS.md`, `projet/STATUT.md` et `.agents/skills/start/SKILL.md`. Explique-moi où nous en sommes et aide-moi à faire une seule prochaine action. Je débute : définis les mots techniques au moment où ils deviennent utiles. Ne construis rien avant que nous ayons un plan approuvé.
 
-`start` propose ensuite le mode express ou accompagné selon le risque et le besoin ; tu le confirmes. Puis il demande le but, le public et les données du projet, et recommande le parcours utile. Voir `MODES.md`. Le front-end, le back-end, la base de données, l'hébergement et le DNS sont expliqués dans `parcours/SOCLE-TECHNIQUE.md` **au moment du choix**. Un outil ou une étape peut être marqué « non nécessaire ».
+`start` propose ensuite le mode express ou accompagné selon le risque et le besoin ; tu le confirmes. Si tu réponds « je ne sais pas », l'assistant commence en mode accompagné et te redemande ton choix après cette première étape. Puis il demande le but, le public et les données du projet, et recommande le parcours utile. Voir `MODES.md`. Le front-end, le back-end, la base de données, l'hébergement et le DNS sont expliqués dans `parcours/SOCLE-TECHNIQUE.md` **au moment du choix**. Un outil ou une étape peut être marqué « non nécessaire ».
 
 ## 5. Suis le même fil à chaque lot
 

@@ -16,3 +16,7 @@ jobs:
         run: python3 scripts/verifier_framework.py
       - name: Liens Markdown locaux
         run: python3 scripts/verifier_liens.py
+      - name: Synchronisation des Skills
+        run: python3 scripts/synchroniser_skills.py
+      - name: Copie de projet et protections
+        run: python3 -m unittest discover -s tests -v

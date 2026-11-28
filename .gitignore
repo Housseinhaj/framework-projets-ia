@@ -7,6 +7,8 @@ projet/CLIENT-PRIVE.md
 projet/SECRETS.md
 
 # Secrets et sorties locales
+__pycache__/
+*.py[cod]
 .env
 .env.*
 !.env.example
