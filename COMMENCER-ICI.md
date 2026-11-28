@@ -4,7 +4,7 @@
 
 ## 1. Récupère le framework
 
-Ouvre le [dépôt GitHub du framework](https://github.com/Housseinhaj/framework-projets-ia). Si ton compte a accès au dépôt, demande à ton assistant : « Récupère ce dépôt dans un nouveau dossier sur mon ordinateur, ouvre-le et lis `COMMENCER-ICI.md`. Explique-moi chaque action avant de la faire. » Un dépôt privé exige une invitation GitHub ; ce lien seul ne donne pas accès à tout le monde. Ne copie jamais un projet personnel ou un secret dans le dépôt modèle.
+Ouvre le [dépôt GitHub du framework](https://github.com/Housseinhaj/framework-projets-ia). Si ton compte a accès au dépôt, demande à ton assistant : « Récupère ce dépôt dans un nouveau dossier sur mon ordinateur, ouvre-le et lis `COMMENCER-ICI.md`. Explique-moi chaque action avant de la faire. » Ce dépôt est public et utilisable comme modèle GitHub. Ne copie jamais un projet personnel ou un secret dans le dépôt modèle.
 
 Tu peux aussi télécharger une archive du dépôt depuis GitHub et ouvrir son dossier extrait dans ton assistant. Garde l'original comme modèle, puis crée une copie de travail pour chaque nouveau projet.
 
@@ -13,12 +13,14 @@ Tu peux aussi télécharger une archive du dépôt depuis GitHub et ouvrir son d
 | Ta situation | Première action | Premier résultat attendu |
 |---|---|---|
 | **Nouvelle idée** | Crée une copie du modèle, puis ouvre-la dans ton assistant. | Une fiche `projet/PROFIL.md` commencée. |
-| **Site ou application existante** | Ouvre d'abord le projet existant. Dans Claude Code, utilise `/init` si `CLAUDE.md` manque. | Un inventaire de l'existant, sans écraser le code. |
+| **Code existant : POC, MVP ou application** | Ouvre d'abord le projet existant. Dans Claude Code, utilise `/init` si `CLAUDE.md` manque. | Un inventaire de l'existant, sans écraser le code. |
+| **Seulement une URL, des captures ou des documents** | Donne les sources disponibles et tes droits ; l’assistant distingue ce qui est visible de ce qu’il faut reconstruire. | Inventaire sans supposer avoir le code. |
+| **Je ne sais pas** | Dis ce que tu as déjà : idée, lien, dossier, captures ou rien. L’assistant pose deux ou trois questions courtes pour te guider. | Un point de départ proposé, à confirmer. |
 | **Retour après une pause** | Ouvre le projet et demande `prime`. | Un résumé vérifié et une seule prochaine action. |
 
 Si tu ne sais pas dans quelle ligne te placer, ouvre le dossier du projet et dis à l'assistant : « Lis les instructions du dossier, dis-moi ce qui existe et aide-moi à choisir la première action. »
 
-La première question de `start` est : **« Pars-tu de zéro, d’un projet dont tu possèdes le code, ou d’une application à étudier et reconstruire avec les droits nécessaires ? »** L’assistant demande ensuite une seule information manquante à la fois. Si tu ne comprends pas sa question, dis « Explique-moi avec un exemple ».
+La première question de `start` inclut aussi « je ne sais pas » : **« Pars-tu de zéro, d’un projet dont tu as le code, d’une application à étudier avec les droits nécessaires, ou tu ne sais pas encore ? »** L’assistant demande ensuite une seule information manquante à la fois. Si tu ne comprends pas sa question, dis « Explique-moi avec un exemple ».
 
 ## 3. Pour un nouveau projet, prépare la copie
 
@@ -36,7 +38,7 @@ Dans Claude Code ou OpenCode, essaie `/start`. Dans Codex, sélectionne le Skill
 
 > Lis `AGENTS.md`, `projet/STATUT.md` et `.agents/skills/start/SKILL.md`. Explique-moi où nous en sommes et aide-moi à faire une seule prochaine action. Je débute : définis les mots techniques au moment où ils deviennent utiles. Ne construis rien avant que nous ayons un plan approuvé.
 
-`start` demande le but, le public et les données du projet, puis recommande le parcours utile. Le front-end, le back-end, la base de données, l'hébergement et le DNS sont expliqués dans `parcours/SOCLE-TECHNIQUE.md` **au moment du choix**. Un outil ou une étape peut être marqué « non nécessaire ».
+`start` propose ensuite le mode express ou accompagné selon le risque et le besoin ; tu le confirmes. Puis il demande le but, le public et les données du projet, et recommande le parcours utile. Voir `MODES.md`. Le front-end, le back-end, la base de données, l'hébergement et le DNS sont expliqués dans `parcours/SOCLE-TECHNIQUE.md` **au moment du choix**. Un outil ou une étape peut être marqué « non nécessaire ».
 
 ## 5. Suis le même fil à chaque lot
 

@@ -40,3 +40,16 @@ Le choix d'un modèle ou fournisseur (Anthropic, OpenAI, Gemini, DeepSeek, Qwen,
 | Automatisation | Déclencheur, source, destinataire, doublons, erreurs, droits et coût d'exécution. | Interface web et hébergement si aucun écran n'est demandé. |
 
 Lire `QUALITE.md` pour choisir les vérifications ; une rubrique non applicable est marquée comme telle avec une raison. Le dossier `integrations/` explique l'activation progressive, et `COMPATIBILITE.md` rappelle les différences entre assistants.
+
+## Déclencheurs des briques
+
+| Indice observé | Brique à examiner | Première preuve légère |
+|---|---|---|
+| Interface visible | Design, responsive, clavier et parcours principal | Capture mobile/ordinateur et interaction réelle |
+| Comptes ou données personnelles | Authentification, permissions, sécurité renforcée, conservation | Test d’accès autorisé et refusé |
+| Données à conserver | Base, sauvegarde et restauration | Essai avec données fictives et restauration |
+| Action externe répétitive | Automatisation, MCP ou API | Cas valide, invalide et doublon |
+| Service à rendre accessible | Hébergement, domaine et DNS | Prévisualisation vérifiée avant publication |
+| Travail indépendant important | Agent ou sous-agent de revue | Retour avec preuve et périmètre clair |
+
+Pour chaque brique, vérifier la capacité déjà présente, choisir une option proportionnée, activer au moment du lot concerné et consigner « non nécessaire » si elle ne sert pas le projet.

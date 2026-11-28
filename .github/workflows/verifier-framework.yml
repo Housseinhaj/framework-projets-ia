@@ -1,0 +1,18 @@
+name: Vérifier le framework
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Structure et exclusions
+        run: python3 scripts/verifier_framework.py
+      - name: Liens Markdown locaux
+        run: python3 scripts/verifier_liens.py

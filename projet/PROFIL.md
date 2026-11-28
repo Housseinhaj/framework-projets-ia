@@ -8,6 +8,8 @@
 - Bénéficiaire et responsable de l’exploitation :
 - Date et version du profil :
 
+- Mode confirmé : express / accompagné / à confirmer
+
 ## Besoin
 
 - Problème à résoudre :

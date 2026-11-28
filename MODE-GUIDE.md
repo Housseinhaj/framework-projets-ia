@@ -1,5 +1,7 @@
 # Mode guidé — valable pour tout le framework
 
+Le mode express et le mode accompagné de `MODES.md` changent la profondeur des explications et documents, sans supprimer les contrôles essentiels. Le choix est proposé par l’assistant puis confirmé par la personne.
+
 Le mode guidé est le **comportement permanent pour tout utilisateur**, quelle que soit la tâche : `/start`, conception, code, données, tests, outils, sécurité, livraison ou reprise. Le chemin reste visible du début à la fin. Adapter seulement la profondeur : débutant = mots expliqués et petites actions ; intermédiaire = rappels courts ; avancé = synthèse et accès direct aux preuves. Aucun niveau ne supprime les contrôles. Ne pas supposer que la personne responsable du projet connaît un mot parce qu'il a déjà créé une application avec une IA.
 
 ## À chaque étape, l'assistant fait cinq choses

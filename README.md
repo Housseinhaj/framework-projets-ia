@@ -1,57 +1,34 @@
 # Framework Projets IA
 
-**Première visite : ouvrir `COMMENCER-ICI.md`**, puis lancer le Skill `start` dans une copie du framework. Cette page est l'unique entrée pour un débutant ; le présent README sert de carte de référence. `MODE-GUIDE.md` règle l'accompagnement dans tous les parcours.
+Un guide en français pour créer ou reprendre un site, une application privée ou professionnelle, un tableau de bord ou une automatisation avec un assistant IA. Il fournit une méthode et des Skills ; il ne crée pas une application à lui seul.
 
-**Front-end, back-end, base de données, hébergeur et DNS :** ouvrir `parcours/SOCLE-TECHNIQUE.md` après le profil du projet. La fiche explique HTML/CSS/JavaScript et situe Supabase, Vercel, Cloudflare Pages et OVHcloud comme options à décider selon le besoin.
+## Commencer
 
-Framework ouvert pour concevoir, réaliser, évaluer, livrer et maintenir des projets numériques avec un assistant IA. Ses textes, modèles et critères sont originaux. Le [kit public de Brice](https://github.com/BriGadja/noesia-claude-code-kit) fait partie des références méthodologiques ; aucun support privé de formation n’est redistribué.
+1. Sur cette page GitHub, clique **Use this template** puis **Create a new repository**. Le nouveau dépôt est à toi : ton travail ne modifie pas ce modèle.
+2. Ouvre ton nouveau dépôt dans ton assistant IA. Si tu ne sais pas comment le récupérer sur ton ordinateur, donne son lien à l'assistant et demande-lui de t'aider à l'ouvrir.
+3. Tape `/start`. Si la commande n'est pas reconnue, écris : **« Lis `AGENTS.md`, `COMMENCER-ICI.md` et `.agents/skills/start/SKILL.md`. Guide-moi une étape à la fois. »**
+4. La première question distingue **idée neuve**, **code existant**, **application à étudier avec les droits nécessaires** et **« je ne sais pas »**. L'assistant propose ensuite un mode express ou accompagné, explique pourquoi et te laisse confirmer.
 
-## Démarrer en 5 minutes
+Pour un projet local sans nouveau dépôt GitHub, tu peux cloner ce modèle puis demander à l'assistant de créer une copie avec `python3 scripts/nouveau_projet.py /chemin/vers/nouveau-projet`. Le script refuse un dossier existant et ne copie ni `.git`, ni mémoire personnelle, ni vrai `.env`.
 
-**Entrée guidée dans une copie du framework :** après avoir ouvert le dossier dans l'assistant, lancer le Skill `start` (`/start` dans Claude Code ou OpenCode, `$start` ou sélection du Skill dans Codex si disponible). Il détecte si cette copie est neuve ou déjà utilisée et propose la prochaine action. Dans un dépôt tiers où les Skills n'ont pas été ajoutés, commencer par `parcours/REPRISE-EXISTANT.md` ; Claude Code offre sa commande native `/init` même sans le framework. Le script ci-dessous reste le moyen de créer une copie neuve.
+## Comment il t'accompagne
 
-1. Dupliquer ce dossier pour un nouveau projet, sans écraser un projet existant.
-2. Ouvrir `AGENTS.md` avec Claude Code, Codex, OpenCode ou OpenChamber. Dans Claude Code, `CLAUDE.md` importe les mêmes règles.
-3. Remplir `projet/PROFIL.md` avec le besoin, le client, les données, le budget, les outils déjà disponibles et le niveau de risque. Une inconnue reste « à confirmer ».
-4. Suivre `METHODE.md`. Pour une page de présentation, partir de `parcours/LANDING-PAGE.md` ; pour une application, de `parcours/WEBAPP.md` ; pour une automatisation, de `parcours/N8N.md`. Les parcours se combinent.
-5. À chaque phase, conserver dans `projet/DECISIONS.md` la décision, sa raison et sa preuve. Utiliser `QUALITE.md` avant toute livraison.
+Le chemin commun est : **comprendre le besoin → choisir les composants utiles → planifier un petit lot → réaliser → vérifier → clore ou livrer selon le projet**. À chaque étape, l'assistant indique la prochaine action, explique les mots nécessaires et montre une preuve légère. Il peut proposer Skills, agents, MCP ou plugins au moment utile. La personne arbitre les choix de coût, données, sécurité ou comportement ; elle garde la saisie des secrets et les autorisations humaines.
 
-Pour comprendre **le parcours complet avec un exemple concret**, lire d'abord `GUIDE-UTILISATEUR.md` ; `GUIDE-PAS-A-PAS.md` sert de rappel court. Les phases commerciales, la facturation, les sous-agents, MCP, plugins et services externes sont activés seulement lorsque le projet le justifie. `integrations/ACTIVATION-PROGRESSIVE.md` indique quand envisager chaque capacité et comment la vérifier.
+Le [mode express ou accompagné](MODES.md) adapte la longueur des explications et documents, tout en gardant les contrôles essentiels. [COMMENCER-ICI.md](COMMENCER-ICI.md) détaille la première séance ; [PARCOURS-UNIVERSEL.md](PARCOURS-UNIVERSEL.md) décrit la suite et [TESTER-UN-PROJET.md](TESTER-UN-PROJET.md) explique les vérifications.
 
-Le framework ne choisit ni fournisseur, ni abonnement, ni architecture à ta place. Il prépare un arbitrage lorsque ce choix touche au coût, à la sécurité, aux données ou au comportement attendu.
-
-## Carte du dossier
-
-| Fichier ou dossier | Rôle |
+| Besoin | À ouvrir au moment utile |
 |---|---|
-| `AGENTS.md`, `CLAUDE.md` | Règles communes et adaptation Claude Code |
-| `MODE-GUIDE.md` | Façon d'accompagner un débutant à chaque étape et dans chaque Skill |
-| `METHODE.md`, `QUALITE.md`, `SECURITE.md` | Cycle de projet et critères de passage |
-| `PROGRAMME.md`, `PROGRESSION.md`, `exercices/` | Apprentissage progressif en français |
-| `SOURCES.md`, `ACTUALISATION.md` | Références, dates et contrôle des évolutions |
-| `MEMORY.md` | Mémoire personnelle locale, exclue de Git |
-| `.env.example`, `ENVIRONNEMENT.md` | Modèle de variables sans secret et mode d'emploi ; le vrai `.env` reste local |
-| `projet/` | Profil, brief, plan, état de reprise et fiches facultatives ; contenu versionnable s'il ne contient pas de données confidentielles |
-| `modele-projet/` | Copies vierges utilisées par le script de nouveau projet |
-| `parcours/SOCLE-TECHNIQUE.md` | Front-end, back-end, données, hébergement et DNS expliqués au moment utile |
-| `parcours/` | Variantes landing page, application, dashboard, n8n, livraison |
-| `.agents/skills/` | Procédures réutilisables, découvertes par Codex et OpenCode |
-| `.claude/skills/` | Liens vers ces mêmes Skills pour Claude Code |
-| `agents/`, `integrations/` | Rôles déléguables, catalogue et procédures d'activation |
-| `exemples/` | Cas remplis montrant les décisions, les preuves et les branches facultatives |
+| Interface, design, responsive, boutons et couleurs | `parcours/LANDING-PAGE.md`, Skill `design`, `QUALITE.md` |
+| Front-end, back-end, base, hébergement, domaine et DNS | `parcours/SOCLE-TECHNIQUE.md` |
+| Sécurité, données et régression | `SECURITE.md`, `TESTER-UN-PROJET.md` |
+| Automatisation, MCP, plugins et sous-agents | `integrations/ACTIVATION-PROGRESSIVE.md`, `agents/ROLES.md` |
+| Projet existant ou POC/MVP | `parcours/REPRISE-EXISTANT.md`, Skill `init` |
 
-## Usage des commandes
+## État des preuves
 
-Les Skills personnalisés comprennent `start`, `init`, `prime`, `brainstorm`, `architect`, `design`, `qualifier`, `chiffrer`, `evoluer`, `validation`, `execution`, `close`, `livrer`, `diagnostic-securite`, `dashboard` et `n8n`. Selon l'outil, invoquer le Skill par `/nom`, `$nom`, le sélecteur de Skills, ou demander « applique la procédure nom ». Dans Claude Code, `/init`, `/plan` et `/clear` sont natifs ; le Skill portable `init` n'y remplace pas `/init`. Voir `COMPATIBILITE.md` pour la reprise d'un projet existant sans `CLAUDE.md`. Une commande ne donne jamais, à elle seule, l'autorisation de déployer, de payer ou d'envoyer au client.
+La structure et la copie d'un projet ont été vérifiées automatiquement. Un scénario technique de bout en bout est documenté dans [TEST-ACCEPTATION.md](TEST-ACCEPTATION.md). La découverte des Skills et l'expérience réelle d'un débutant dépendent encore de l'assistant utilisé : l'essai personnel du mainteneur reste nécessaire avant de déclarer le parcours pleinement validé. Les tests Playwright multi-navigateurs précédemment tentés dans l'environnement de développement restent non vérifiés.
 
-## Exemple de première mission
+## Sources et licence
 
-« Je veux une landing page pour un artisan. Aide-moi à remplir le profil, explique les mots nouveaux, propose le parcours le plus simple et arrête-toi avant tout coût ou publication. »
-
-## Statut
-
-Version initiale locale du 27 novembre 2026. Conserver ce dossier maître comme modèle ; créer une copie neuve avant d'y inscrire des données de projet. Le script utilise `modele-projet/` et ne recopie ni la mémoire personnelle, ni un projet déjà rempli, ni les données privées. Les adaptations doivent être vérifiées dans chaque outil installé. Aucune intégration n'est activée par défaut. Lire `SOURCES.md` pour les limites de l'inventaire Noésia et `COMPATIBILITE.md` pour les vérifications par outil.
-
-## Chemin commun et preuves
-
-[PARCOURS-UNIVERSEL.md](PARCOURS-UNIVERSEL.md) guide site, application privée, outil interne ou automatisation avec tout assistant compatible avec les fichiers du projet. [TESTER-UN-PROJET.md](TESTER-UN-PROJET.md) décrit les contrôles concrets et les preuves.
+Les références publiques sont dans [SOURCES.md](SOURCES.md). Le [kit public de Brice](https://github.com/BriGadja/noesia-claude-code-kit) a inspiré certaines idées de parcours ; aucun support privé de formation n'est redistribué. Licence [MIT](LICENSE).

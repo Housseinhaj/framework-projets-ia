@@ -14,6 +14,8 @@ REQUIRED = (
     "AGENTS.md",
     "CLAUDE.md",
     "COMMENCER-ICI.md",
+    "MODES.md",
+    "README.md",
     "PARCOURS-UNIVERSEL.md",
     "TESTER-UN-PROJET.md",
     "GUIDE-UTILISATEUR.md",
