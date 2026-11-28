@@ -1,0 +1,24 @@
+# Mémoire personnelle et données de mission
+MEMORY.md
+PROGRESSION.md
+memory/
+private/
+projet/CLIENT-PRIVE.md
+projet/SECRETS.md
+
+# Secrets et sorties locales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.mcp.json
+.claude/settings.local.json
+.opencode/opencode.local.json
+node_modules/
+dist/
+build/
+coverage/
+.DS_Store
