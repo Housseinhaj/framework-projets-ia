@@ -2,11 +2,15 @@
 
 **Le framework est un guide de travail pour ton assistant IA, quel que soit son fournisseur.** Il t'aide à décider quoi faire, à construire par petits lots et à vérifier le résultat. Il n'installe aucun service à ton insu.
 
-## 1. Récupère le framework
+## 1. Prépare-toi et récupère le framework
 
-Ouvre le [dépôt GitHub du framework](https://github.com/Housseinhaj/framework-projets-ia). Le chemin conseillé est **Use this template** (« Utiliser ce modèle ») → **Create a new repository** (« Créer un dépôt ») : cela crée ton propre dépôt, séparé du modèle. Depuis l'assistant, le navigateur ou l'environnement auquel tu as accès, demande : « Aide-moi à ouvrir mon nouveau dépôt et lis `COMMENCER-ICI.md`. Explique-moi chaque action avant de la faire. » Il n'y a pas de système à choisir : l'assistant adapte la façon d'ouvrir et de travailler au contexte disponible. Ne copie jamais un projet personnel ou un secret dans le dépôt modèle.
+Tu peux commencer sans savoir programmer. Un **ordinateur est recommandé** pour créer l’application et manipuler les fichiers. Un téléphone ou une tablette convient pour lire et préparer l’idée, mais certaines installations et manipulations seront limitées. Il te faut aussi un navigateur, une connexion Internet et un assistant IA capable d’accéder aux fichiers du projet.
 
-Si tu ne veux pas créer de dépôt GitHub, tu peux cloner ou télécharger une archive du modèle. Garde l'original intact, puis crée une copie locale avec le script de l'étape 3. **Choisis une seule voie : dépôt créé avec le bouton GitHub ou copie locale par script.**
+Le chemin le plus simple est d’utiliser un compte GitHub. GitHub est un site qui garde les fichiers de ton projet en ligne. Si tu n’as pas de compte, [crée-en un gratuitement](https://github.com/signup), suis les étapes affichées et confirme ton adresse e-mail. Puis ouvre le [framework sur GitHub](https://github.com/Housseinhaj/framework-projets-ia), clique **Use this template** (« Utiliser ce modèle »), puis **Create a new repository** (« Créer un dépôt »). Cela fabrique ta copie personnelle : tes changements ne touchent pas au modèle original.
+
+**Sans compte GitHub :** tu peux demander à l’assistant de t’aider à télécharger les fichiers et à les ouvrir dans un environnement compatible. La méthode dépend de l’assistant et de l’accès dont tu disposes. Si tu bloques, dis simplement : « Je n’ai pas de compte GitHub, aide-moi à commencer sans me perdre. »
+
+Un « dépôt » est le dossier de projet conservé par GitHub. « Use this template » crée une copie à toi. « Cloner » récupère le dépôt et son historique sur un ordinateur. Tu n’as pas besoin d’apprendre ces détails maintenant : suis le chemin GitHub ci-dessus ou demande l’aide de l’assistant. Ne mets jamais de mot de passe ou de clé secrète dans le dépôt.
 
 ## 2. Choisis ton point de départ
 

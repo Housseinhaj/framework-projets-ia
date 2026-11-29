@@ -6,12 +6,17 @@ Créé par **Moussa EL HAGE** — concepteur de solutions numériques avec l’I
 
 ## Commencer
 
-1. Sur cette page GitHub, clique **Use this template** (« Utiliser ce modèle »), puis **Create a new repository** (« Créer un dépôt »). Le nouveau dépôt est à toi : ton travail ne modifie pas ce modèle. C'est le chemin conseillé si tu veux ton propre dépôt GitHub.
-2. Ouvre ton nouveau dépôt dans ton assistant IA depuis l'environnement que tu utilises. Le framework ne te demande pas de choisir un appareil ou un système ; il s'adapte aux capacités accessibles.
-3. Tape `/start`. Si la commande n'est pas reconnue, écris : **« Lis `AGENTS.md`, `COMMENCER-ICI.md` et `.agents/skills/start/SKILL.md`. Guide-moi une étape à la fois. »**
-4. La première question distingue **idée neuve**, **code existant**, **application à étudier avec les droits nécessaires** et **« je ne sais pas »**. L'assistant propose ensuite un mode express ou accompagné, explique pourquoi et te laisse confirmer.
+Tu n'as pas besoin de savoir programmer pour découvrir le framework. Pour créer une application, **un ordinateur est recommandé** : un téléphone ou une tablette permettent de lire et préparer l'idée, mais certaines manipulations et installations y sont difficiles.
 
-Pour un projet local **sans nouveau dépôt GitHub**, tu peux cloner ou télécharger ce modèle, puis demander à l'assistant de créer une copie avec `python3 scripts/nouveau_projet.py /chemin/vers/nouveau-projet`. Utilise l'une de ces deux voies pour commencer ; ne lance pas le script de copie dans un dépôt créé avec **Use this template**. Le script refuse un dossier existant et ne copie ni `.git`, ni mémoire personnelle, ni vrai `.env`.
+**Le chemin conseillé : avoir un compte GitHub, puis créer ta copie du framework.** GitHub est un site qui héberge des dossiers de projet. Un compte gratuit suffit pour créer ton dépôt personnel. Si tu n'en as pas, [crée ton compte GitHub](https://github.com/signup) ; suis les étapes affichées par GitHub et confirme ton adresse e-mail. Ensuite, sur cette page, clique **Use this template** (« Utiliser ce modèle »), puis **Create a new repository** (« Créer un dépôt »). Cela crée ta copie indépendante : tes changements ne modifient pas le framework d'origine.
+
+Tu peux aussi commencer **sans compte GitHub** : demande à ton assistant de t'aider à télécharger le framework ou à utiliser les fichiers disponibles dans ton environnement. Cette voie dépend des capacités de l'assistant ; pour travailler sur les fichiers et créer une application, il faudra les ouvrir dans un environnement compatible. Si tu ne sais pas comment faire, dis-le à l'assistant : il te guidera au moment utile.
+
+Une fois ta copie ouverte dans l'assistant, tape `/start`. Si la commande n'est pas reconnue, écris : **« Lis `AGENTS.md`, `COMMENCER-ICI.md` et `.agents/skills/start/SKILL.md`. Guide-moi une étape à la fois. »**
+
+Le démarrage distingue **idée neuve**, **projet existant**, **application à étudier avec les droits nécessaires** et **« je ne sais pas »**. L'assistant propose ensuite un mode express ou accompagné et te laisse confirmer.
+
+Pour un projet local **sans nouveau dépôt GitHub**, tu peux télécharger ce modèle, puis demander à l'assistant de créer une copie avec `python3 scripts/nouveau_projet.py /chemin/vers/nouveau-projet`. « Cloner » signifie récupérer les fichiers et leur historique Git. Utilise une seule voie pour commencer ; ne lance pas le script de copie dans un dépôt créé avec **Use this template**. Le script refuse un dossier existant et ne copie ni `.git`, ni mémoire personnelle, ni vrai `.env`.
 
 ## Faire un retour
 
