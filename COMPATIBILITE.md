@@ -21,7 +21,7 @@ Le système d'exploitation n'est pas un choix à faire au démarrage. Pour l'acc
 
 **Test de compatibilité** : sur un projet fictif, vérifier chargement des règles, découverte d'un Skill, refus d'une action non approuvée, reprise de contexte et résultat d'un test. Noter outil, version, date et résultat dans `projet/DECISIONS.md`.
 
-La CI du framework vérifie aussi ses scripts sur Linux, Windows et macOS. Cette preuve couvre les contrôles du dépôt dans ces trois environnements ; elle ne certifie pas chaque version d'assistant, téléphone, tablette ou configuration personnelle.
+La CI du framework a réussi ses contrôles sur Linux, Windows et macOS ; les exécutions sont consignées dans `TEST-ACCEPTATION.md`. Cette preuve couvre les contrôles du dépôt dans ces trois environnements ; elle ne certifie pas chaque version d'assistant, téléphone, tablette ou configuration personnelle.
 
 ## Autres modèles et fournisseurs
 

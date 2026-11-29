@@ -30,7 +30,9 @@ La grille [ESSAI-DEBUTANT.md](ESSAI-DEBUTANT.md) prépare l'essai personnel de M
 
 Le binaire officiel Gitleaks 8.30.1 a été téléchargé hors du dépôt et son archive macOS x64 validée avec l'empreinte publiée par le projet. Dans deux dépôts Git temporaires supprimés après l'essai, un motif de jeton synthétique a été détecté dans un ancien commit même après suppression du fichier ; sa valeur était absente de `stdout` et `stderr`. Un dépôt distinct sans secret a réussi. Les rapports temporaires ont été supprimés. Aucun faux secret n'a été écrit dans le dépôt du framework.
 
-La première CI de scanner, sur Ubuntu, a réussi sur le commit `8c3b82d` : [scan Gitleaks](https://github.com/Housseinhaj/framework-projets-ia/actions/runs/46275382441) et [contrôles structurels](https://github.com/Housseinhaj/framework-projets-ia/actions/runs/46275382456). La matrice sera élargie à Linux, Windows et macOS afin de vérifier l'adaptation réelle aux trois familles de systèmes ; ce nouvel essai attend la publication du changement. L'essai temporaire avec faux motif reste fait en local pour ne jamais pousser de valeur de test.
+La première CI de scanner, sur Ubuntu, a réussi sur le commit `8c3b82d` : [scan Gitleaks](https://github.com/Housseinhaj/framework-projets-ia/actions/runs/46275382441) et [contrôles structurels](https://github.com/Housseinhaj/framework-projets-ia/actions/runs/46275382456). La matrice a ensuite été exécutée sur le commit `93ac872` : les contrôles du framework et Gitleaks ont réussi sur **Ubuntu 24.04, Windows 2022 et macOS 15** ([vérification du framework](https://github.com/Housseinhaj/framework-projets-ia/actions/runs/46277097986), [analyse des secrets](https://github.com/Housseinhaj/framework-projets-ia/actions/runs/46277097947)). L'essai temporaire avec faux motif reste fait en local pour ne jamais pousser une valeur de test.
+
+Ces runners vérifient trois familles d'environnements de bureau. Ils ne sont pas un essai direct sur un téléphone Android ou iOS ; le guide explique comment poursuivre depuis une interface mobile quand l'exécution locale n'est pas disponible.
 
 ## Essai navigateur distant — 28 novembre 2026
 
