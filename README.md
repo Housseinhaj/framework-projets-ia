@@ -2,6 +2,8 @@
 
 Un guide en français pour créer ou reprendre un site, une application privée ou professionnelle, un tableau de bord ou une automatisation avec un assistant IA. Il fournit une méthode et des Skills ; il ne crée pas une application à lui seul.
 
+Créé par **Moussa EL HAGE** — concepteur de solutions numériques avec l’IA.
+
 ## Commencer
 
 1. Sur cette page GitHub, clique **Use this template** (« Utiliser ce modèle »), puis **Create a new repository** (« Créer un dépôt »). Le nouveau dépôt est à toi : ton travail ne modifie pas ce modèle. C'est le chemin conseillé si tu veux ton propre dépôt GitHub.
@@ -10,6 +12,10 @@ Un guide en français pour créer ou reprendre un site, une application privée 
 4. La première question distingue **idée neuve**, **code existant**, **application à étudier avec les droits nécessaires** et **« je ne sais pas »**. L'assistant propose ensuite un mode express ou accompagné, explique pourquoi et te laisse confirmer.
 
 Pour un projet local **sans nouveau dépôt GitHub**, tu peux cloner ou télécharger ce modèle, puis demander à l'assistant de créer une copie avec `python3 scripts/nouveau_projet.py /chemin/vers/nouveau-projet`. Utilise l'une de ces deux voies pour commencer ; ne lance pas le script de copie dans un dépôt créé avec **Use this template**. Le script refuse un dossier existant et ne copie ni `.git`, ni mémoire personnelle, ni vrai `.env`.
+
+## Faire un retour
+
+Après un essai, [consulte le guide d'essai](ESSAI-DEBUTANT.md), puis [ouvre un retour d'expérience](https://github.com/Housseinhaj/framework-projets-ia/issues/new?template=retour-experience.yml). Les retours aident à repérer ce qui est clair et ce qui doit être amélioré. N'inclus aucun mot de passe, clé, donnée privée ou renseignement personnel.
 
 ## Comment il t'accompagne
 
