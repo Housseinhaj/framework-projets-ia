@@ -34,4 +34,19 @@ Pour un essai court, répondre « je ne sais pas encore » à la première quest
 - Étape où l'essai s'est arrêté :
 - Verdict personnel : utilisable / à corriger / non vérifié :
 
+## Mesure des sessions pilotes
+
+Pour comparer les essais, noter des observations factuelles, sans transformer les premières séances en seuils d'échec. Faire plusieurs sessions avec des personnes et assistants différents avant de proposer des seuils ; expliquer alors pourquoi ces seuils correspondent à une friction réelle.
+
+| Mesure | Comment la relever |
+|---|---|
+| Temps jusqu'à la première action comprise | Heure de départ et heure où la personne peut reformuler puis commencer l'action sans aide. |
+| Commandes non reconnues | Commande tentée, assistant/version et solution de secours utilisée. |
+| Questions répétées | Sujet déjà répondu puis reposé, et étape concernée. |
+| Tentatives | Nombre de reformulations nécessaires avant une réponse exploitable. |
+| Aide humaine | À quelle étape, par qui et pour quelle difficulté. |
+| Abandon | Dernière étape atteinte et raison donnée, sans interpréter à la place de la personne. |
+
+Conserver uniquement les notes utiles au test. Ne pas enregistrer de secret, données client ou données personnelles inutiles. Les seuils éventuels seront proposés après l'analyse de plusieurs sessions, puis explicitement validés.
+
 Un résultat « non reconnu » pour `/start` n'empêche pas l'essai en langage naturel, mais il reste une limite de compatibilité à signaler. Le verdict « utilisable » exige le retour réel de la personne qui a fait l'essai.

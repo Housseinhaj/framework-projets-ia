@@ -26,6 +26,12 @@ Cinq copies temporaires isolées ont ensuite été créées pour vérifier la pr
 
 La grille [ESSAI-DEBUTANT.md](ESSAI-DEBUTANT.md) prépare l'essai personnel de Moussa. Son résultat doit être ajouté ici après l'essai, sans remplacer un « non vérifié » par une réussite supposée.
 
+## Contrôle local Gitleaks isolé — 29 novembre 2026
+
+Le binaire officiel Gitleaks 8.30.1 a été téléchargé hors du dépôt et son archive macOS x64 validée avec l'empreinte publiée par le projet. Dans deux dépôts Git temporaires supprimés après l'essai, un motif de jeton synthétique a été détecté dans un ancien commit même après suppression du fichier ; sa valeur était absente de `stdout` et `stderr`. Un dépôt distinct sans secret a réussi. Les rapports temporaires ont été supprimés. Aucun faux secret n'a été écrit dans le dépôt du framework.
+
+La CI versionnée emploie la même version du scanner sur Ubuntu x64 et valide l'archive avec son empreinte officielle dédiée à Linux x64. Son premier résultat distant reste à confirmer après publication du changement.
+
 ## Essai navigateur distant — 28 novembre 2026
 
 Le [run GitHub Actions 46175826165](https://github.com/Housseinhaj/framework-projets-ia/actions/runs/46175826165), sur le commit `9468ae5060aefee7649c8aa2f5618676593533b8`, a créé une copie neuve pour chaque essai et servi l'exemple `Atelier Lune` localement sur le runner Ubuntu 24.04. Playwright 1.55.0 a exécuté **6 tests sur 6 avec succès** : Chromium, Firefox et WebKit, chacun en ordinateur (1280 × 800) et mobile (390 × 844). Aucun test n'a été ignoré ou classé instable.

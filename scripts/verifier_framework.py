@@ -24,6 +24,7 @@ REQUIRED = (
     "METHODE.md",
     "QUALITE.md",
     "SECURITE.md",
+    ".github/workflows/verifier-secrets.yml",
     ".env.example",
     ".gitignore",
     ".agents/skills/start/SKILL.md",
@@ -40,6 +41,8 @@ REQUIRED = (
     "projet/STATUT.md",
     "modele-projet/BRIEF.md",
     "modele-projet/STATUT.md",
+    "modele-projet/COUTS.md",
+    "projet/COUTS.md",
     "integrations/PROCEDURES.md",
     "integrations/exemples-n8n/tri-demandes-fictives.json",
     "exemples/INDEX.md",
@@ -48,11 +51,24 @@ REQUIRED = (
     "exemples/N8N-DEMANDES.md",
     "exemples/REPRISE-SITE.md",
     "scripts/nouveau_projet.py",
+    "scripts/scan_secrets_ci.sh",
 )
 
 
 def check() -> list[str]:
     errors = [f"Manquant : {name}" for name in REQUIRED if not (ROOT / name).is_file()]
+    secret_workflow = (ROOT / ".github/workflows/verifier-secrets.yml").read_text(encoding="utf-8")
+    for required in ("permissions:\n  contents: read", "fetch-depth: 0", "run: bash scripts/scan_secrets_ci.sh"):
+        if required not in secret_workflow:
+            errors.append("Workflow de scan complet Gitleaks incomplet")
+    scanner_script = (ROOT / "scripts/scan_secrets_ci.sh").read_text(encoding="utf-8")
+    for required in (
+        'GITLEAKS_VERSION="8.30.1"',
+        'GITLEAKS_SHA256="551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"',
+        "--redact --no-banner --log-level error",
+    ):
+        if required not in scanner_script:
+            errors.append("Scanner Gitleaks absent, non vérifié ou sortie non masquée")
     for skill in sorted((ROOT / ".agents/skills").glob("*/SKILL.md")):
         body = skill.read_text(encoding="utf-8")
         front = re.match(r"\A---\n(.*?)\n---\n", body, re.S)

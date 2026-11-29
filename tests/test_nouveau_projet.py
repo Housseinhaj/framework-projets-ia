@@ -46,12 +46,18 @@ class NouveauProjetTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         for name in (
             "AGENTS.md", "CLAUDE.md", "COMMENCER-ICI.md", ".env.example",
-            "projet/PROFIL.md", "projet/PLAN.md", "MEMORY.md", "PROGRESSION.md",
+            "projet/PROFIL.md", "projet/PLAN.md", "projet/COUTS.md", "MEMORY.md", "PROGRESSION.md",
         ):
             self.assertTrue((self.destination / name).is_file(), name)
         for name in (".git", ".env", ".mcp.json", "private", "memory"):
             self.assertFalse((self.destination / name).exists(), name)
         self.assertIn("Mode confirmé : express / accompagné / à confirmer", (self.destination / "projet/PROFIL.md").read_text(encoding="utf-8"))
+        profile = (self.destination / "projet/PROFIL.md").read_text(encoding="utf-8")
+        self.assertIn("débutant / intermédiaire / expert / je ne sais pas encore", profile)
+        self.assertIn("aucune activation payante", profile)
+        costs = (self.destination / "projet/COUTS.md").read_text(encoding="utf-8")
+        self.assertIn("aucun compte payant", costs)
+        self.assertIn("Source officielle et date", costs)
         self.assertIn("Mémoire personnelle locale", (self.destination / "MEMORY.md").read_text(encoding="utf-8"))
 
 

@@ -15,6 +15,8 @@ Pour un projet local **sans nouveau dépôt GitHub**, tu peux cloner ou téléch
 
 Le chemin commun est : **comprendre le besoin → choisir les composants utiles → planifier un petit lot → réaliser → vérifier → clore ou livrer selon le projet**. À chaque étape, l'assistant indique la prochaine action, explique les mots nécessaires et montre une preuve légère. Il peut proposer Skills, agents, MCP ou plugins au moment utile. La personne arbitre les choix de coût, données, sécurité ou comportement ; elle garde la saisie des secrets et les autorisations humaines.
 
+Pour chaque projet neuf, le profil demande le niveau d'accompagnement et rend le budget explicite, y compris « inconnu ». Le registre `projet/COUTS.md` sert à vérifier tarifs, quotas, dépassements et données transmises. Tant que le prix n'est pas vérifié et le choix humain confirmé, l'assistant peut concevoir une option mais ne doit pas activer un service payant.
+
 Le [mode express ou accompagné](MODES.md) adapte la longueur des explications et documents, tout en gardant les contrôles essentiels. [COMMENCER-ICI.md](COMMENCER-ICI.md) détaille la première séance ; [PARCOURS-UNIVERSEL.md](PARCOURS-UNIVERSEL.md) décrit la suite et [TESTER-UN-PROJET.md](TESTER-UN-PROJET.md) explique les vérifications.
 
 | Besoin | À ouvrir au moment utile |
@@ -27,7 +29,7 @@ Le [mode express ou accompagné](MODES.md) adapte la longueur des explications e
 
 ## État des preuves
 
-La structure, les copies de Skills et la création d'un projet sont contrôlées automatiquement. Le [test d'acceptation](TEST-ACCEPTATION.md) décrit l'essai technique et les six contrôles Playwright réussis sur l'exemple fictif avec Chromium, Firefox et WebKit, en formats ordinateur et mobile. Leur exécution est [consultable sur GitHub Actions](https://github.com/Housseinhaj/framework-projets-ia/actions/runs/46175826165). Les navigateurs restent bloqués au lancement dans l'environnement local Mac utilisé pour le premier essai. La découverte des Skills et l'expérience réelle d'un débutant dépendent encore de l'assistant utilisé : [l'essai personnel du démarrage](ESSAI-DEBUTANT.md) reste nécessaire avant de déclarer le parcours pleinement validé.
+La structure, les copies de Skills, la création d'un projet et la présence des protections de l'analyse de secrets sont contrôlées automatiquement. Le [test d'acceptation](TEST-ACCEPTATION.md) décrit l'essai technique et les six contrôles Playwright réussis sur l'exemple fictif avec Chromium, Firefox et WebKit, en formats ordinateur et mobile. Leur exécution est [consultable sur GitHub Actions](https://github.com/Housseinhaj/framework-projets-ia/actions/runs/46175826165). Les navigateurs restent bloqués au lancement dans l'environnement local Mac utilisé pour le premier essai. La découverte des Skills et l'expérience réelle d'un débutant dépendent encore de l'assistant utilisé : [l'essai personnel du démarrage](ESSAI-DEBUTANT.md) reste nécessaire avant de déclarer le parcours pleinement validé.
 
 ## Sources et licence
 

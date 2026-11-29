@@ -7,6 +7,8 @@
 - Contexte : personnel / familial / interne / client / public / autre :
 - Bénéficiaire et responsable de l’exploitation :
 - Date et version du profil :
+- Niveau choisi par la personne : débutant / intermédiaire / expert / je ne sais pas encore :
+- Niveau d'accompagnement proposé par l'assistant, et pourquoi :
 
 - Mode confirmé : express / accompagné / à confirmer
 
@@ -42,9 +44,10 @@
 - Logique hors navigateur et données à conserver, si nécessaires :
 - Hébergeur, propriétaire du domaine et gestionnaire DNS :
 
-- Budget décidé :
+- Budget décidé : montant / plafond / aucun coût supplémentaire / inconnu :
+- Si le budget est inconnu : aucune activation payante ni engagement financier avant vérification et décision explicite :
 - Services déjà payés :
-- Coûts supplémentaires envisagés, à confirmer :
+- Coûts supplémentaires envisagés, statut (vérifié / estimation / à vérifier), source et date :
 - Assistant IA et modèle souhaités, s’ils sont connus :
 - Capacités déjà disponibles (navigateur, code, Skills, MCP, plugins) :
 - Outils imposés par le contexte :
