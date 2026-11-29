@@ -15,7 +15,7 @@ Faire comprendre une offre à une personne cible et lui permettre une action cla
 ## Construction
 
 1. Écrire un plan de contenu : titre compréhensible, bénéfice, fonctionnement, preuve, questions fréquentes et appel à l'action.
-2. Dessiner la hiérarchie mobile puis desktop ; prévoir les états de chargement et d'erreur si la page a un formulaire.
+2. Dessiner une hiérarchie responsive : téléphone étroit, tablette et ordinateur large ; prévoir les états de chargement et d'erreur si la page a un formulaire. Aucun système particulier n'est imposé.
 3. Choisir la technologie la plus simple compatible avec les besoins, la propriété du client et la maintenance prévue.
    Suivre `SOCLE-TECHNIQUE.md` pour apprendre le rôle de HTML, CSS et JavaScript, puis décider si un service de formulaire, une base, un hébergeur et un domaine sont utiles.
 4. Réaliser par sections ; vérifier les liens, le formulaire et la destination des données.
@@ -24,7 +24,7 @@ Faire comprendre une offre à une personne cible et lui permettre une action cla
 ## Évaluation
 
 - Une personne nouvelle peut expliquer l'offre et trouver l'action principale sans aide.
-- Affichage et navigation au clavier vérifiés sur mobile et desktop.
+- Affichage responsive et navigation au clavier vérifiés sur téléphone, tablette et ordinateur ; interactions tactiles et clavier contrôlées.
 - Texte alternatif, contrastes, titres et erreurs de formulaire vérifiés.
 - Balises de page, partage social, liens et indexation vérifiés si le référencement est requis.
 - Mesure d'audience et consentement vérifiés selon les outils et la juridiction.

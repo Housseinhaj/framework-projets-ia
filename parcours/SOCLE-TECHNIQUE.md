@@ -6,7 +6,7 @@ Utiliser cette fiche **après le profil du projet et avant le plan de constructi
 
 **But** : dessiner le parcours et la page. Le *front-end* est la partie visible dans le navigateur. **HTML** organise le contenu, **CSS** règle l'apparence et **JavaScript** (`.js`) ajoute des comportements. Ils peuvent être écrits directement ou produits par un outil de développement ; l'assistant montre toujours quels fichiers portent ces rôles.
 
-**Question de l'assistant** : « Que doit voir et pouvoir faire le visiteur sur la première page ? » Pour une landing page simple : titre, explication, preuve et bouton de contact. Commencer par un rendu local sur mobile et ordinateur. Vérifier que le texte est compréhensible, que le bouton fonctionne et que la page reste lisible au clavier. Une page sans interaction complexe peut ne nécessiter aucun JavaScript.
+**Question de l'assistant** : « Que doit voir et pouvoir faire le visiteur sur la première page ? » Pour une landing page simple : titre, explication, preuve et bouton de contact. Prévoir d'emblée un rendu responsive pour téléphone, tablette et ordinateur, quel que soit leur système. Vérifier que le texte est compréhensible, que le bouton fonctionne et que la page reste lisible au clavier et au toucher. Une page sans interaction complexe peut ne nécessiter aucun JavaScript.
 
 ## Étape 2 — Ce qui doit se passer hors du navigateur : le back-end
 

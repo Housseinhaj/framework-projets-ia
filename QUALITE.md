@@ -18,7 +18,8 @@ Pour le mode opératoire des essais navigateur, Playwright et Lighthouse, lire `
 ## Avant recette
 
 - Parcours principal, erreurs et cas limites testés.
-- Interface vérifiée sur tailles d'écran pertinentes, clavier et lecteur d'écran lorsque pertinent.
+- Interface web responsive vérifiée par défaut sur une vue téléphone étroite, une vue intermédiaire/tablette et une vue ordinateur large ; aucun système d'exploitation unique n'est imposé.
+- Interactions principales utilisables au toucher et au clavier ; lecteurs d'écran vérifiés lorsque pertinents.
 - Performance, accessibilité, contenu et référencement vérifiés selon le type de site.
 - Aucun secret dans Git, dans le navigateur public ou dans les journaux.
 - Autorisation et séparation des données testées si le projet a des comptes.

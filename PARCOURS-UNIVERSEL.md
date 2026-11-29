@@ -45,7 +45,7 @@ Lire `QUALITE.md` pour choisir les vérifications ; une rubrique non applicable 
 
 | Indice observé | Brique à examiner | Première preuve légère |
 |---|---|---|
-| Interface visible | Design, responsive, clavier et parcours principal | Capture mobile/ordinateur et interaction réelle |
+| Interface visible | Design responsive par défaut, clavier, tactile et parcours principal | Vérifier les vues étroite, tablette et large ; interaction réelle sur les contrôles principaux |
 | Comptes ou données personnelles | Authentification, permissions, sécurité renforcée, conservation | Test d’accès autorisé et refusé |
 | Données à conserver | Base, sauvegarde et restauration | Essai avec données fictives et restauration |
 | Action externe répétitive | Automatisation, MCP ou API | Cas valide, invalide et doublon |

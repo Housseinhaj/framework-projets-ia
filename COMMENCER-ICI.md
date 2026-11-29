@@ -4,7 +4,7 @@
 
 ## 1. Récupère le framework
 
-Ouvre le [dépôt GitHub du framework](https://github.com/Housseinhaj/framework-projets-ia). Le chemin conseillé est **Use this template** (« Utiliser ce modèle ») → **Create a new repository** (« Créer un dépôt ») : cela crée ton propre dépôt, séparé du modèle. Demande ensuite à ton assistant : « Aide-moi à ouvrir mon nouveau dépôt et lis `COMMENCER-ICI.md`. Explique-moi chaque action avant de la faire. » Ne copie jamais un projet personnel ou un secret dans le dépôt modèle.
+Ouvre le [dépôt GitHub du framework](https://github.com/Housseinhaj/framework-projets-ia). Le chemin conseillé est **Use this template** (« Utiliser ce modèle ») → **Create a new repository** (« Créer un dépôt ») : cela crée ton propre dépôt, séparé du modèle. Depuis l'assistant, le navigateur ou l'environnement auquel tu as accès, demande : « Aide-moi à ouvrir mon nouveau dépôt et lis `COMMENCER-ICI.md`. Explique-moi chaque action avant de la faire. » Il n'y a pas de système à choisir : l'assistant adapte la façon d'ouvrir et de travailler au contexte disponible. Ne copie jamais un projet personnel ou un secret dans le dépôt modèle.
 
 Si tu ne veux pas créer de dépôt GitHub, tu peux cloner ou télécharger une archive du modèle. Garde l'original intact, puis crée une copie locale avec le script de l'étape 3. **Choisis une seule voie : dépôt créé avec le bouton GitHub ou copie locale par script.**
 
@@ -19,6 +19,8 @@ Si tu ne veux pas créer de dépôt GitHub, tu peux cloner ou télécharger une 
 | **Retour après une pause** | Ouvre le projet et demande `prime`. | Un résumé vérifié et une seule prochaine action. |
 
 Si tu ne sais pas dans quelle ligne te placer, ouvre le dossier du projet et dis à l'assistant : « Lis les instructions du dossier, dis-moi ce qui existe et aide-moi à choisir la première action. »
+
+Tu peux suivre ce même parcours sur ordinateur, téléphone ou tablette. Si l'assistant courant peut lire les fichiers ou le dépôt, il avance avec les outils disponibles. S'il ne peut pas lancer les commandes depuis cet appareil, il t'aide quand même à clarifier, décider et préparer le plan ; il ne prétend pas avoir réalisé les tests et garde une prochaine action claire. Il n'exige pas un abonnement ou une installation payante pour continuer.
 
 La première question de `start` inclut aussi « je ne sais pas » : **« Pars-tu de zéro, d’un projet dont tu as le code, d’une application à étudier avec les droits nécessaires, ou tu ne sais pas encore ? »** L’assistant demande ensuite une seule information manquante à la fois. Si tu ne comprends pas sa question, dis « Explique-moi avec un exemple ».
 
@@ -48,4 +50,4 @@ Un projet client ajoute la recette, la remise et éventuellement la facturation 
 
 **Pour voir un exemple renseigné**, ouvre `exemples/LANDING-ARTISAN.md`. Les autres situations sont dans `exemples/INDEX.md`. Le détail de la méthode et les différences entre assistants restent disponibles dans `GUIDE-UTILISATEUR.md` et `COMPATIBILITE.md`.
 
-**Pour tout autre type de projet**, suivre [PARCOURS-UNIVERSEL.md](PARCOURS-UNIVERSEL.md) ; pour la preuve des tests, suivre [TESTER-UN-PROJET.md](TESTER-UN-PROJET.md).
+**Pour tout autre type de projet**, suivre [PARCOURS-UNIVERSEL.md](PARCOURS-UNIVERSEL.md) ; pour la compatibilité des environnements, lire [COMPATIBILITE-ENVIRONNEMENTS.md](COMPATIBILITE-ENVIRONNEMENTS.md) ; pour la preuve des tests, suivre [TESTER-UN-PROJET.md](TESTER-UN-PROJET.md).

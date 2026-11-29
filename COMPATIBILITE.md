@@ -4,6 +4,8 @@
 
 Le workflow de `METHODE.md` est le contrat portable. Les commandes et chemins sont des adaptateurs. Ne pas confondre compatibilité des fichiers avec équivalence des permissions ou des résultats.
 
+Le système d'exploitation n'est pas un choix à faire au démarrage. Pour l'accès depuis ordinateur, téléphone ou tablette, l'adaptation aux capacités de session, les voies de repli et la compatibilité responsive des applications web, suivre `COMPATIBILITE-ENVIRONNEMENTS.md`.
+
 `start` est un Skill propre à ce framework : `.claude/skills/start/` pour Claude Code, `.agents/skills/start/` pour Codex et OpenCode, plus le raccourci `.opencode/commands/start.md`. Selon l'outil, invoquer `/start`, `$start`, le sélecteur de Skills ou une demande en langage naturel. Vérifier sa découverte dans la version installée avant de compter sur le raccourci.
 
 | Outil | Instructions | Skills | Contrôle à effectuer |
@@ -18,6 +20,8 @@ Le workflow de `METHODE.md` est le contrat portable. Les commandes et chemins so
 `/init`, `/plan` et `/clear` sont natifs dans Claude Code. Sur un projet existant sans `CLAUDE.md`, `/init` crée un premier fichier à partir du code ; si le fichier existe, la commande suggère des améliorations. Relire et compléter le but du produit, les usages et les consignes récurrentes, puis vérifier le chargement avec `/context all`. Dans une copie neuve du framework, `CLAUDE.md` et `AGENTS.md` existent déjà : `/init` est facultatif. OpenCode reçoit ici des raccourcis `/init` et `/plan` ; `/init` applique le Skill portable `.agents/skills/init/` sans écraser les instructions existantes. Le Skill `validation` prépare une revue du plan ; `execution` travaille uniquement sur un plan approuvé. `/clear` dépend du mécanisme natif de nouvelle conversation de chaque outil : aucun simple prompt ne peut garantir l'effacement du contexte. Dans un outil sans alias `/...`, formuler la demande en langage naturel. Un changement d'assistant commence toujours par `prime` et la lecture des décisions, jamais par une supposition sur l'état de la conversation précédente.
 
 **Test de compatibilité** : sur un projet fictif, vérifier chargement des règles, découverte d'un Skill, refus d'une action non approuvée, reprise de contexte et résultat d'un test. Noter outil, version, date et résultat dans `projet/DECISIONS.md`.
+
+La CI du framework vérifie aussi ses scripts sur Linux, Windows et macOS. Cette preuve couvre les contrôles du dépôt dans ces trois environnements ; elle ne certifie pas chaque version d'assistant, téléphone, tablette ou configuration personnelle.
 
 ## Autres modèles et fournisseurs
 

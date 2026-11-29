@@ -24,6 +24,7 @@ REQUIRED = (
     "METHODE.md",
     "QUALITE.md",
     "SECURITE.md",
+    "COMPATIBILITE-ENVIRONNEMENTS.md",
     ".github/workflows/verifier-secrets.yml",
     ".env.example",
     ".gitignore",
@@ -51,21 +52,31 @@ REQUIRED = (
     "exemples/N8N-DEMANDES.md",
     "exemples/REPRISE-SITE.md",
     "scripts/nouveau_projet.py",
-    "scripts/scan_secrets_ci.sh",
+    "scripts/scan_secrets_ci.py",
 )
 
 
 def check() -> list[str]:
     errors = [f"Manquant : {name}" for name in REQUIRED if not (ROOT / name).is_file()]
     secret_workflow = (ROOT / ".github/workflows/verifier-secrets.yml").read_text(encoding="utf-8")
-    for required in ("permissions:\n  contents: read", "fetch-depth: 0", "run: bash scripts/scan_secrets_ci.sh"):
-        if required not in secret_workflow:
-            errors.append("Workflow de scan complet Gitleaks incomplet")
-    scanner_script = (ROOT / "scripts/scan_secrets_ci.sh").read_text(encoding="utf-8")
     for required in (
-        'GITLEAKS_VERSION="8.30.1"',
-        'GITLEAKS_SHA256="551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"',
-        "--redact --no-banner --log-level error",
+        "permissions:\n  contents: read",
+        "fetch-depth: 0",
+        "os: [ubuntu-24.04, windows-2022, macos-15]",
+        "run: python scripts/scan_secrets_ci.py",
+    ):
+        if required not in secret_workflow:
+            errors.append("Workflow multi-système de scan Gitleaks incomplet")
+    framework_workflow = (ROOT / ".github/workflows/verifier-framework.yml").read_text(encoding="utf-8")
+    if "os: [ubuntu-24.04, windows-2022, macos-15]" not in framework_workflow:
+        errors.append("Workflow de validation absent d'un système pris en charge")
+    scanner_script = (ROOT / "scripts/scan_secrets_ci.py").read_text(encoding="utf-8")
+    for required in (
+        'VERSION = "8.30.1"',
+        '"linux_x64": "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb"',
+        '"windows_x64": "d29144deff3a68aa93ced33dddf84b7fdc26070add4aa0f4513094c8332afc4e"',
+        '"windows_arm64": "b95f5e4f5c425cedca7ee203d9afd29597e692c4924a12ed42f970537c72cc0f"',
+        '"git", "--redact", "--no-banner", "--log-level"',
     ):
         if required not in scanner_script:
             errors.append("Scanner Gitleaks absent, non vérifié ou sortie non masquée")

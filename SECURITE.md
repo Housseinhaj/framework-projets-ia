@@ -44,6 +44,6 @@ La CI utilise Gitleaks pour chercher des secrets connus dans l'historique access
 - Si une vraie clé est détectée : arrêter son usage, révoquer/renouveler auprès du fournisseur, examiner les journaux et l'exposition, puis nettoyer l'historique si nécessaire. Supprimer simplement le fichier ou ajouter un commit ne rend pas la clé sûre.
 - Un passage vert ne remplace ni l'examen du `.gitignore`, ni les permissions minimales, ni les règles de la plateforme.
 
-Consulter le [workflow de détection](.github/workflows/verifier-secrets.yml), son [script vérifiable](scripts/scan_secrets_ci.sh) et les [références officielles Gitleaks](SOURCES.md).
+Consulter le [workflow de détection](.github/workflows/verifier-secrets.yml), son [script vérifiable](scripts/scan_secrets_ci.py) et les [références officielles Gitleaks](SOURCES.md).
 
 Un fichier d'instructions n'est pas une barrière de sécurité. Les permissions de l'outil, les règles du dépôt, les protections de la plateforme et, si utile, les hooks doivent faire appliquer les interdictions techniques. Ne pas activer un hook qui envoie des données à un tiers sans examen et accord.

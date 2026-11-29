@@ -9,6 +9,8 @@ Appliquer `MODE-GUIDE.md` : situer l’étape, expliquer les mots nouveaux, guid
 
 Lire `MODES.md` et `PARCOURS-UNIVERSEL.md`. Commencer par expliquer en deux phrases ce qu'est le framework : un dossier de méthode, de fiches et de Skills, pas une application qui fabrique automatiquement un site. Inspecter le dossier actuellement ouvert avant d'écrire. Lire `AGENTS.md`, `projet/STATUT.md`, `projet/PROFIL.md` et `projet/PLAN.md` s'ils existent, puis regarder les fichiers et l'historique du projet. Ne jamais supposer que l'on se trouve dans une copie neuve du framework. Si les fichiers ne permettent pas déjà de connaître la situation, poser cette première question : « Pars-tu de zéro, d'un projet dont tu as le code, d'une application à étudier avec les droits nécessaires, ou tu ne sais pas encore ? » Ne pas la reposer si la réponse est déjà dans les fichiers ou dans l'échange.
 
+Ne demande pas à l'utilisateur de sélectionner un appareil ou un système d'exploitation. Consulte `COMPATIBILITE-ENVIRONNEMENTS.md`, repère les capacités que l'assistant a réellement dans la session et adapte les actions à ces capacités. Le même accueil et le même parcours fonctionnent sur ordinateur, téléphone ou tablette ; si l'outil courant ne peut pas exécuter du code, avance sur les tâches possibles et consigne les tests qui restent à faire dans un environnement accessible.
+
 Si la personne répond « je ne sais pas », demander au plus trois éléments courts : a-t-elle une idée, un dossier/code, une URL/capture ou rien ; qui utilisera le résultat ; existe-t-il des données privées ? Proposer alors un point de départ sans inventer.
 
 Classer la situation selon les faits observés :

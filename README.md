@@ -5,7 +5,7 @@ Un guide en français pour créer ou reprendre un site, une application privée 
 ## Commencer
 
 1. Sur cette page GitHub, clique **Use this template** (« Utiliser ce modèle »), puis **Create a new repository** (« Créer un dépôt »). Le nouveau dépôt est à toi : ton travail ne modifie pas ce modèle. C'est le chemin conseillé si tu veux ton propre dépôt GitHub.
-2. Ouvre ton nouveau dépôt dans ton assistant IA. Si tu ne sais pas comment le récupérer sur ton ordinateur, donne son lien à l'assistant et demande-lui de t'aider à l'ouvrir.
+2. Ouvre ton nouveau dépôt dans ton assistant IA depuis l'environnement que tu utilises. Le framework ne te demande pas de choisir un appareil ou un système ; il s'adapte aux capacités accessibles.
 3. Tape `/start`. Si la commande n'est pas reconnue, écris : **« Lis `AGENTS.md`, `COMMENCER-ICI.md` et `.agents/skills/start/SKILL.md`. Guide-moi une étape à la fois. »**
 4. La première question distingue **idée neuve**, **code existant**, **application à étudier avec les droits nécessaires** et **« je ne sais pas »**. L'assistant propose ensuite un mode express ou accompagné, explique pourquoi et te laisse confirmer.
 
@@ -29,7 +29,9 @@ Le [mode express ou accompagné](MODES.md) adapte la longueur des explications e
 
 ## État des preuves
 
-La structure, les copies de Skills, la création d'un projet et la présence des protections de l'analyse de secrets sont contrôlées automatiquement. Le [test d'acceptation](TEST-ACCEPTATION.md) décrit l'essai technique et les six contrôles Playwright réussis sur l'exemple fictif avec Chromium, Firefox et WebKit, en formats ordinateur et mobile. Leur exécution est [consultable sur GitHub Actions](https://github.com/Housseinhaj/framework-projets-ia/actions/runs/46175826165). Les navigateurs restent bloqués au lancement dans l'environnement local Mac utilisé pour le premier essai. La découverte des Skills et l'expérience réelle d'un débutant dépendent encore de l'assistant utilisé : [l'essai personnel du démarrage](ESSAI-DEBUTANT.md) reste nécessaire avant de déclarer le parcours pleinement validé.
+La structure, les copies de Skills, la création d'un projet et l'analyse Gitleaks de l'historique sont contrôlées automatiquement. Le [test d'acceptation](TEST-ACCEPTATION.md) décrit les preuves locales et les runs CI. Les six contrôles Playwright déjà réussis sur l'exemple fictif utilisaient Chromium, Firefox et WebKit en formats ordinateur et mobile ; leur [run GitHub Actions](https://github.com/Housseinhaj/framework-projets-ia/actions/runs/46175826165) est consultable. Un premier blocage de navigateur s'est produit dans un environnement de test local Mac ; les scénarios ont ensuite réussi sur un runner Linux. Cela ne constitue pas un essai physique de tous les appareils. La découverte des Skills et l'expérience réelle d'un débutant dépendent encore de l'assistant utilisé : [l'essai personnel du démarrage](ESSAI-DEBUTANT.md) reste nécessaire avant de déclarer le parcours pleinement validé.
+
+Le parcours ne dépend d'aucun appareil précis. La vérification est lancée sur plusieurs systèmes par GitHub Actions ; l'usage depuis un téléphone ou une tablette dépend des accès que l'assistant fournit dans son application. Le [guide de compatibilité des environnements](COMPATIBILITE-ENVIRONNEMENTS.md) explique comment avancer sans choisir un système et sans présenter comme exécuté un test qui ne l'a pas été.
 
 ## Sources et licence
 

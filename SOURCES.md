@@ -15,11 +15,12 @@ Sources primaires consultées le 29 novembre 2026 :
 - [README officiel de Gitleaks Action](https://github.com/gitleaks/gitleaks-action/blob/e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e/README.md) — l'action a été évaluée ; son dépôt indique qu'un compte d'organisation doit demander une clé de licence actuellement gratuite. Son mode push/PR analyse les changements transmis à l'événement.
 - [Version officielle du scanner Gitleaks 8.30.1](https://github.com/gitleaks/gitleaks/releases/tag/v8.30.1) — version fixée par le script ; dernière publication vérifiée le 29 novembre 2026.
 - [Licence MIT de Gitleaks 8.30.1](https://github.com/gitleaks/gitleaks/blob/v8.30.1/LICENSE) et [documentation du CLI](https://github.com/gitleaks/gitleaks/blob/v8.30.1/README.md) — scanner libre, détection dans les dépôts et options de masquage.
-- [Empreintes des archives de la version 8.30.1](https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_checksums.txt) — empreinte Linux x64 reprise dans le script puis comparée avant l'exécution.
+- [Empreintes des archives de la version 8.30.1](https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_checksums.txt) — empreintes officielles des plateformes prises en charge, comparées avant exécution.
+- [Runners GitHub hébergés](https://docs.github.com/en/actions/reference/runners/github-hosted-runners) — étiquettes standard Linux, Windows et macOS et gratuité des runners standards sur dépôt public.
 - [Facturation officielle GitHub Actions](https://docs.github.com/en/actions/concepts/billing-and-usage) — runners standards gratuits sur dépôts publics ; les runners plus puissants et certains usages privés peuvent être facturés selon les conditions du compte.
 
 Le choix retenu est le CLI MIT plutôt que l'action : cela évite la demande d'une clé distincte pour les comptes d'organisation et permet d'exécuter une analyse complète de l'historique accessible depuis la révision clonée. Aucun service de scan tiers ne reçoit le code.
 
-Le workflow utilise `ubuntu-24.04`, un runner standard GitHub. La documentation de facturation consultée indique que les runners standards sont gratuits sur les dépôts publics ; les runners plus puissants ne le sont pas nécessairement. Ne pas remplacer ce runner sans revérifier les coûts.
+Les contrôles sont lancés sur les runners standards `ubuntu-24.04`, `windows-2022` et `macos-15`. La documentation de facturation consultée indique que les runners standards sont gratuits sur les dépôts publics ; les runners plus puissants ne le sont pas nécessairement. Ne pas les remplacer sans revérifier les coûts.
 
 Les coûts et limites des autres services d'un projet doivent être vérifiés dans `projet/COUTS.md` à partir des pages tarifaires officielles au moment de leur activation.
