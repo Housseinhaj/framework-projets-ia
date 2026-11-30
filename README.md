@@ -6,27 +6,27 @@ Créé par **Moussa EL HAGE** — concepteur de solutions numériques avec l’I
 
 ## Commencer
 
-Tu n'as pas besoin de savoir programmer. **Un ordinateur est recommandé** pour créer ton projet.
+Tu n’as pas besoin de savoir programmer. **Un ordinateur est recommandé** pour ouvrir les fichiers et créer une application.
 
-### 1. Crée ta copie
+### 1. Crée ta copie GitHub
 
-[**Créer ma copie du framework sur GitHub**](https://github.com/Housseinhaj/framework-projets-ia/generate)
+[**Créer ma copie du framework**](https://github.com/Housseinhaj/framework-projets-ia/generate)
 
-Connecte-toi à GitHub, choisis un nom pour ton dépôt, puis clique **Create repository**. C'est ta copie personnelle ; tu ne modifies pas le modèle original. Pas encore de compte ? [Crée un compte GitHub gratuit](https://github.com/signup), puis reviens au lien ci-dessus.
+Connecte-toi à GitHub, choisis un nom, puis clique **Create repository**. Tu peux garder ta copie privée. [Crée un compte GitHub gratuit](https://github.com/signup) si tu n’en as pas. Sans compte, tu peux [télécharger le framework en ZIP](https://github.com/Housseinhaj/framework-projets-ia/archive/refs/heads/main.zip), mais tu n’auras pas de dépôt personnel.
 
-### 2. Ouvre « Commencer ici » dans ta copie
+### 2. Ouvre ta copie dans un assistant IA
 
-Après la création, GitHub ouvre ton nouveau dépôt. Clique sur **COMMENCER-ICI.md** dans la liste des fichiers : le guide t'indique comment ouvrir ta copie dans un outil de création avec IA.
+Créer la copie ne l’ouvre pas automatiquement dans ton assistant. Soit tu connectes GitHub dans un assistant qui le permet et tu sélectionnes ton nouveau dépôt, soit tu cliques **Code → Download ZIP**, tu décompresses le fichier, puis tu ouvres ce dossier dans l’assistant. Le guide [COMMENCER-ICI.md](COMMENCER-ICI.md) montre comment faire selon l’outil.
 
-Un **outil de création avec IA** est une application qui peut lire les fichiers du projet et t'aider à les créer ou modifier. Exemples : **Claude Code, Codex, OpenCode et OpenChamber**. Utilise celui auquel tu as accès.
+### 3. Lance le guide dans la conversation
 
-### 3. Lance le démarrage guidé
+Une fois le projet ouvert dans l’assistant, lance le Skill `start` depuis sa liste de Skills ou utilise le raccourci indiqué dans [COMMENCER-ICI.md](COMMENCER-ICI.md). Si aucun raccourci ne marche, colle ce message dans la conversation :
 
-Quand ta copie est ouverte dans cet outil, tape `/start`. Si cette commande n'existe pas, demande : **« Lis `AGENTS.md`, `COMMENCER-ICI.md` et `.agents/skills/start/SKILL.md`. Je débute : guide-moi une étape à la fois. »** L'outil t'aide à choisir entre une idée neuve, un projet existant ou « je ne sais pas ».
+> Lis `AGENTS.md` et `.agents/skills/start/SKILL.md`. Confirme que tu vois ces fichiers, puis guide-moi une étape à la fois. Je débute. Explique les mots techniques simplement et propose-moi un plan avant toute modification.
 
-**Sans compte GitHub :** demande à ton outil de création avec IA : « Aide-moi à récupérer les fichiers du framework et à les ouvrir ici, étape par étape. » Cette solution dépend des fonctions de l'outil utilisé.
+L’assistant doit pouvoir lire le dossier du framework. Si tu ne sais pas comment l’ouvrir, suis le guide [Commencer ici](COMMENCER-ICI.md). Le framework est gratuit ; certains assistants et services peuvent être payants. Vérifie les coûts avant d’activer un service.
 
-Pour un projet local avancé, tu peux aussi télécharger ce modèle puis créer une copie avec `python3 scripts/nouveau_projet.py /chemin/vers/nouveau-projet`. Cette méthode nécessite un ordinateur et un terminal ; elle n'est pas nécessaire pour le démarrage conseillé ci-dessus.
+La copie de départ contient déjà les consignes et le Skill `start` : tu n’as pas à installer un Skill séparément. Selon l’assistant, le raccourci peut varier ou ne pas être disponible ; le message ci-dessus est la solution de secours. Pour une copie locale avancée, le script `scripts/nouveau_projet.py` reste disponible et nécessite un terminal.
 
 ## Faire un retour
 

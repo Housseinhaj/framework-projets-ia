@@ -8,6 +8,18 @@ Le framework emploie des synthèses originales et n’inclut aucun support de fo
 - [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Learn_web_development), [Playwright](https://playwright.dev/docs/intro), [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview) : développement et vérification.
 
 Consigner dans le projet la source exacte, sa date de consultation, ce qui a été vérifié et ce qui reste une hypothèse.
+
+## Démarrer avec GitHub et les assistants IA — consulté le 30 novembre 2026
+
+- [Créer un dépôt depuis un modèle GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template) — copie personnelle créée à partir d’un dépôt modèle.
+- [Compétence (Skill) dans Codex](https://developers.openai.com/codex/skills) — emplacement des Skills du projet et méthodes pour les invoquer dans Codex.
+- [Premiers pas avec Claude Code](https://code.claude.com/docs/en/overview) — surfaces disponibles et ouverture de Claude Code dans un projet.
+- [Skills dans OpenCode](https://opencode.ai/docs/skills/) et [commandes dans OpenCode](https://opencode.ai/docs/commands/) — détection et invocation des Skills et commandes du projet.
+- [Skills dans OpenChamber](https://github.com/openchamber/openchamber/blob/main/packages/docs/content/docs/skills.mdx) — sélection des Skills depuis l’interface.
+- [Installer et utiliser OpenChamber](https://github.com/openchamber/openchamber/blob/main/packages/docs/content/docs/install.mdx) — environnements et prérequis selon le mode d’installation.
+
+Les raccourcis peuvent varier selon l’application et sa version. Les instructions de `COMMENCER-ICI.md` proposent un message en langage courant comme solution de secours.
+
 # Références techniques — vérification des secrets
 
 Sources primaires consultées le 29 novembre 2026 :
