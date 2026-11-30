@@ -2,17 +2,27 @@
 
 **Le framework est un guide de travail pour ton assistant IA, quel que soit son fournisseur.** Il t'aide à décider quoi faire, à construire par petits lots et à vérifier le résultat. Il n'installe aucun service à ton insu.
 
-## 1. Prépare-toi et récupère le framework
+## 1. Crée ta copie GitHub
 
 Tu peux commencer sans savoir programmer. Un **ordinateur est recommandé** pour créer l’application et manipuler les fichiers. Un téléphone ou une tablette convient pour lire et préparer l’idée, mais certaines installations et manipulations seront limitées. Il te faut aussi un navigateur, une connexion Internet et un assistant IA capable d’accéder aux fichiers du projet.
 
-Le chemin le plus simple est d’utiliser un compte GitHub. GitHub est un site qui garde les fichiers de ton projet en ligne. Si tu n’as pas de compte, [crée-en un gratuitement](https://github.com/signup), suis les étapes affichées et confirme ton adresse e-mail. Puis ouvre le [framework sur GitHub](https://github.com/Housseinhaj/framework-projets-ia), clique **Use this template** (« Utiliser ce modèle »), puis **Create a new repository** (« Créer un dépôt »). Cela fabrique ta copie personnelle : tes changements ne touchent pas au modèle original.
+Le plus simple est d’avoir un compte GitHub. Si tu n’en as pas, [crée-en un gratuitement](https://github.com/signup), puis confirme ton adresse e-mail. Ensuite, clique ici : [**Créer ma copie du framework**](https://github.com/Housseinhaj/framework-projets-ia/generate). Connecte-toi, choisis un nom pour ton dépôt et clique sur **Create repository**. GitHub crée ta copie personnelle ; le modèle original reste intact.
 
-**Sans compte GitHub :** tu peux demander à l’assistant de t’aider à télécharger les fichiers et à les ouvrir dans un environnement compatible. La méthode dépend de l’assistant et de l’accès dont tu disposes. Si tu bloques, dis simplement : « Je n’ai pas de compte GitHub, aide-moi à commencer sans me perdre. »
+**Tu ne veux pas créer de compte ?** Demande à ton outil de création avec IA : « Aide-moi à récupérer les fichiers du framework et à les ouvrir ici, étape par étape. » Cette solution dépend des fonctions de l’outil.
 
-Un « dépôt » est le dossier de projet conservé par GitHub. « Use this template » crée une copie à toi. « Cloner » récupère le dépôt et son historique sur un ordinateur. Tu n’as pas besoin d’apprendre ces détails maintenant : suis le chemin GitHub ci-dessus ou demande l’aide de l’assistant. Ne mets jamais de mot de passe ou de clé secrète dans le dépôt.
+Un « dépôt » est le dossier de projet conservé par GitHub. Tu n’as pas besoin d’apprendre d’autres mots techniques pour commencer. Ne mets jamais de mot de passe ou de clé secrète dans le dépôt.
 
-## 2. Choisis ton point de départ
+## 2. Ouvre le guide de démarrage dans ta copie
+
+Après la création, GitHub ouvre ton nouveau dépôt. Dans la liste des fichiers, clique sur **COMMENCER-ICI.md**. Ce guide t’explique comment ouvrir les fichiers dans un outil de création avec IA, comme Claude Code, Codex, OpenCode ou OpenChamber. C’est l’application qui lit les fichiers et t’aide à construire ton projet.
+
+## 3. Lance le démarrage guidé
+
+Quand ta copie est ouverte dans l’outil, tape `/start`. Si la commande n’est pas reconnue, écris :
+
+> Lis `AGENTS.md`, `COMMENCER-ICI.md` et `.agents/skills/start/SKILL.md`. Je débute : guide-moi une étape à la fois et explique les mots techniques simplement.
+
+## 4. Choisis ton point de départ
 
 | Ta situation | Première action | Premier résultat attendu |
 |---|---|---|
@@ -28,7 +38,7 @@ Tu peux suivre ce même parcours sur ordinateur, téléphone ou tablette. Si l'a
 
 La première question de `start` inclut aussi « je ne sais pas » : **« Pars-tu de zéro, d’un projet dont tu as le code, d’une application à étudier avec les droits nécessaires, ou tu ne sais pas encore ? »** L’assistant demande ensuite une seule information manquante à la fois. Si tu ne comprends pas sa question, dis « Explique-moi avec un exemple ».
 
-## 3. Seulement si tu as choisi la voie locale, prépare la copie
+## 5. Seulement si tu as choisi la voie locale, prépare la copie
 
 Si tu as utilisé **Use this template**, passe directement à l'étape 4 dans ton nouveau dépôt. Sinon, garde ce dossier maître intact. Dans un terminal ouvert ici, demande à l'assistant d'expliquer puis de lancer :
 
@@ -38,7 +48,7 @@ python3 scripts/nouveau_projet.py "/chemin/vers/mon-projet"
 
 La destination doit être un dossier qui n'existe pas encore. `--dry-run` montre l'action sans créer de fichier. Le script ne recopie ni mémoire personnelle ni `.env` réel. Ouvre ensuite **la copie** dans Claude Code, Codex, OpenCode ou OpenChamber.
 
-## 4. Lance le guide
+## 6. Continue avec le guide
 
 Dans Claude Code ou OpenCode, essaie `/start`. Dans Codex, sélectionne le Skill `start` ou dis « applique le Skill start ». Si le raccourci n'apparaît pas, démarre une nouvelle conversation après avoir ouvert le dossier. Si cela ne suffit pas, copie ce message :
 

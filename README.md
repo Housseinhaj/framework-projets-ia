@@ -6,17 +6,27 @@ Créé par **Moussa EL HAGE** — concepteur de solutions numériques avec l’I
 
 ## Commencer
 
-Tu n'as pas besoin de savoir programmer pour découvrir le framework. Pour créer une application, **un ordinateur est recommandé** : un téléphone ou une tablette permettent de lire et préparer l'idée, mais certaines manipulations et installations y sont difficiles.
+Tu n'as pas besoin de savoir programmer. **Un ordinateur est recommandé** pour créer ton projet.
 
-**Le chemin conseillé : avoir un compte GitHub, puis créer ta copie du framework.** GitHub est un site qui héberge des dossiers de projet. Un compte gratuit suffit pour créer ton dépôt personnel. Si tu n'en as pas, [crée ton compte GitHub](https://github.com/signup) ; suis les étapes affichées par GitHub et confirme ton adresse e-mail. Ensuite, sur cette page, clique **Use this template** (« Utiliser ce modèle »), puis **Create a new repository** (« Créer un dépôt »). Cela crée ta copie indépendante : tes changements ne modifient pas le framework d'origine.
+### 1. Crée ta copie
 
-Tu peux aussi commencer **sans compte GitHub** : demande à ton assistant de t'aider à télécharger le framework ou à utiliser les fichiers disponibles dans ton environnement. Cette voie dépend des capacités de l'assistant ; pour travailler sur les fichiers et créer une application, il faudra les ouvrir dans un environnement compatible. Si tu ne sais pas comment faire, dis-le à l'assistant : il te guidera au moment utile.
+[**Créer ma copie du framework sur GitHub**](https://github.com/Housseinhaj/framework-projets-ia/generate)
 
-Une fois ta copie ouverte dans l'assistant, tape `/start`. Si la commande n'est pas reconnue, écris : **« Lis `AGENTS.md`, `COMMENCER-ICI.md` et `.agents/skills/start/SKILL.md`. Guide-moi une étape à la fois. »**
+Connecte-toi à GitHub, choisis un nom pour ton dépôt, puis clique **Create repository**. C'est ta copie personnelle ; tu ne modifies pas le modèle original. Pas encore de compte ? [Crée un compte GitHub gratuit](https://github.com/signup), puis reviens au lien ci-dessus.
 
-Le démarrage distingue **idée neuve**, **projet existant**, **application à étudier avec les droits nécessaires** et **« je ne sais pas »**. L'assistant propose ensuite un mode express ou accompagné et te laisse confirmer.
+### 2. Ouvre « Commencer ici » dans ta copie
 
-Pour un projet local **sans nouveau dépôt GitHub**, tu peux télécharger ce modèle, puis demander à l'assistant de créer une copie avec `python3 scripts/nouveau_projet.py /chemin/vers/nouveau-projet`. « Cloner » signifie récupérer les fichiers et leur historique Git. Utilise une seule voie pour commencer ; ne lance pas le script de copie dans un dépôt créé avec **Use this template**. Le script refuse un dossier existant et ne copie ni `.git`, ni mémoire personnelle, ni vrai `.env`.
+Après la création, GitHub ouvre ton nouveau dépôt. Clique sur **COMMENCER-ICI.md** dans la liste des fichiers : le guide t'indique comment ouvrir ta copie dans un outil de création avec IA.
+
+Un **outil de création avec IA** est une application qui peut lire les fichiers du projet et t'aider à les créer ou modifier. Exemples : **Claude Code, Codex, OpenCode et OpenChamber**. Utilise celui auquel tu as accès.
+
+### 3. Lance le démarrage guidé
+
+Quand ta copie est ouverte dans cet outil, tape `/start`. Si cette commande n'existe pas, demande : **« Lis `AGENTS.md`, `COMMENCER-ICI.md` et `.agents/skills/start/SKILL.md`. Je débute : guide-moi une étape à la fois. »** L'outil t'aide à choisir entre une idée neuve, un projet existant ou « je ne sais pas ».
+
+**Sans compte GitHub :** demande à ton outil de création avec IA : « Aide-moi à récupérer les fichiers du framework et à les ouvrir ici, étape par étape. » Cette solution dépend des fonctions de l'outil utilisé.
+
+Pour un projet local avancé, tu peux aussi télécharger ce modèle puis créer une copie avec `python3 scripts/nouveau_projet.py /chemin/vers/nouveau-projet`. Cette méthode nécessite un ordinateur et un terminal ; elle n'est pas nécessaire pour le démarrage conseillé ci-dessus.
 
 ## Faire un retour
 
