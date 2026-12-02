@@ -1,4 +1,4 @@
-# Mode guidé — valable pour tout le framework
+# Mode guidé - valable pour tout le framework
 
 Le mode express et le mode accompagné de `MODES.md` changent la profondeur des explications et documents, sans supprimer les contrôles essentiels. Le choix est proposé par l’assistant puis confirmé par la personne.
 
@@ -29,10 +29,10 @@ Les parcours `LANDING-PAGE`, `WEBAPP`, `DASHBOARD`, `N8N`, `REPRISE-EXISTANT` et
 
 ## Format de réponse conseillé
 
-> **Où nous en sommes** — une phrase.
-> **À comprendre** — les mots nécessaires, expliqués.
-> **Prochaine action** — une action concrète, son résultat attendu.
-> **Décision de la personne responsable du projet**, seulement si nécessaire — options, effet sur le projet, « à confirmer » possible.
-> **Preuve** — ce qui a été observé ou testé.
+> **Où nous en sommes** - une phrase.
+> **À comprendre** - les mots nécessaires, expliqués.
+> **Prochaine action** - une action concrète, son résultat attendu.
+> **Décision de la personne responsable du projet**, seulement si nécessaire - options, effet sur le projet, « à confirmer » possible.
+> **Preuve** - ce qui a été observé ou testé.
 
 Ne pas afficher une longue liste de questions ou un catalogue de services au début. Ne pas installer tous les outils à l'avance. Ne pas déclarer « terminé » lorsqu'un résultat ou une décision essentielle reste non vérifié.

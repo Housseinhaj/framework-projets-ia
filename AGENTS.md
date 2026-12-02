@@ -31,3 +31,8 @@ Qualifier → choisir les parcours utiles → concevoir → planifier un lot →
 ## À la fin d'une séance
 
 Résume ce qui a changé, les vérifications, les décisions, les points ouverts et la prochaine étape. Mets à jour les fiches projet concernées. Ne copie pas de données personnelles dans `MEMORY.md` sans nécessité ; cette mémoire est locale et privée.
+
+
+## Typographie des livrables
+
+Dans les documents, réponses et autres textes produits pour ce framework, utiliser le tiret simple `-` pour séparer des idées ou introduire une précision. Éviter le tiret long `—` et le tiret demi-cadratin `–`. Conserver les traits d’union nécessaires dans les mots composés et les URL.

@@ -2,22 +2,24 @@
 
 Ce guide t’accompagne depuis la copie du framework jusqu’à la première étape de ton projet. Tu n’as pas besoin de savoir programmer.
 
-## 1. Crée ta copie
+## 1. Récupère les fichiers
 
-Le moyen le plus simple est d’avoir un compte GitHub. [Crée un compte gratuit](https://github.com/signup) si tu n’en as pas, puis ouvre **[Créer ma copie du framework](https://github.com/Housseinhaj/framework-projets-ia/generate)**. Choisis un nom pour ta copie et clique sur **Create repository**. Tu peux la garder privée. Le framework original ne sera pas modifié.
+**Sans compte GitHub :** [télécharge le ZIP](https://github.com/Housseinhaj/framework-projets-ia/archive/refs/heads/main.zip). Sur ton ordinateur, ouvre le fichier téléchargé pour obtenir le dossier du framework.
 
-Sans compte GitHub, tu peux [télécharger les fichiers en ZIP](https://github.com/Housseinhaj/framework-projets-ia/archive/refs/heads/main.zip), les décompresser et ouvrir le dossier dans un outil IA. Tu n’auras alors pas de dépôt GitHub personnel.
+**Avec un compte GitHub :** ouvre **[Créer ma copie](https://github.com/Housseinhaj/framework-projets-ia/generate)**, connecte-toi si GitHub le demande, donne un nom à ta copie et clique **Create repository**. Tu peux choisir de la garder privée. Cette étape crée une copie sur GitHub ; elle ne l’ouvre pas encore dans l’assistant IA.
 
 Un **dépôt** est simplement un dossier de projet conservé sur GitHub. Le framework est gratuit. Certains assistants ou services peuvent demander un compte, un abonnement ou une API payante : vérifie avant d’activer quoi que ce soit. Tu peux lire et copier les fichiers sans payer le framework.
 
-## 2. Ouvre les fichiers dans ton assistant IA
+## 2. Fais ouvrir le dossier dans l’assistant IA
 
-La copie est maintenant sur GitHub, mais elle n’est pas automatiquement ouverte dans ton assistant. Choisis une méthode :
+Un **assistant IA** est l’application dans laquelle tu échanges avec un modèle et où tu peux lui donner accès aux fichiers d’un projet. Ce n’est pas simplement la page Web de GitHub ni une extension de navigateur.
 
-- **Assistant connecté à GitHub** : connecte ton compte GitHub dans l’assistant, puis sélectionne le dépôt que tu viens de créer.
-- **Assistant installé sur ton ordinateur** : dans ton nouveau dépôt, clique sur **Code**, puis **Download ZIP**. Décompresse le fichier et demande à l’assistant d’ouvrir ce dossier comme projet.
+Choisis une seule façon de lui donner les fichiers :
 
-Il faut que l’assistant puisse lire les fichiers du dossier. Si tu ne vois pas comment ouvrir un dépôt ou un dossier dans ton outil, demande-lui ou consulte son aide avant de continuer. Ne colle jamais de mot de passe ni de clé secrète dans une conversation.
+- **Tu as téléchargé le ZIP :** dans l’application d’assistant, choisis **Ouvrir un dossier / Ouvrir un projet**, puis sélectionne le dossier décompressé.
+- **Tu as créé une copie sur GitHub :** soit tu télécharges le ZIP depuis cette copie et ouvres le dossier comme ci-dessus, soit tu connectes GitHub dans l’assistant si celui-ci propose cette fonction, puis tu sélectionnes le dépôt. Une application locale autorisée à gérer des fichiers peut aussi recevoir le lien public et être invitée à télécharger le projet dans un nouveau dossier. Elle doit te demander où le créer et confirmer ensuite qu’elle voit les fichiers.
+
+Ne donne jamais ton mot de passe GitHub à l’assistant. Si la copie est privée, le lien seul ne suffit pas : ouvre-la depuis une session GitHub autorisée ou utilise la connexion officielle proposée par l’application.
 
 ## 3. Lance `start` dans le champ de message de l’assistant
 
@@ -25,14 +27,14 @@ N’écris pas `/start` dans GitHub. Écris-le dans la conversation de l’assis
 
 | Outil | Pour lancer le guide |
 |---|---|
-| **Codex** | Dans l’application, choisis le Skill `start` dans la liste des Skills. Dans Codex CLI ou l’extension, écris `$start` ou ouvre `/skills` et choisis `start`. |
+| **Codex** | Ouvre le dossier comme projet. Dans l’application, choisis le Skill `start` dans la liste des Skills. Dans Codex CLI ou l’extension, écris `$start` ou ouvre `/skills` et choisis `start`. |
 | **Claude Code** | Écris `/start` dans la conversation du projet. |
 | **OpenCode** | Écris `/start` pour la commande du projet, ou `@start` pour demander le Skill. |
 | **OpenChamber** | Écris `$` puis choisis le Skill `start` dans la liste. Le menu `/` sert aux commandes. |
 
 Si le raccourci n’apparaît pas ou n’est pas reconnu, copie ce message dans la conversation de l’assistant, avec le dossier du framework ouvert :
 
-> Lis `AGENTS.md` et `.agents/skills/start/SKILL.md`. Confirme que tu vois ces fichiers, puis guide-moi une étape à la fois. Je débute. Explique les mots techniques simplement et propose-moi un plan avant toute modification.
+> Le dépôt public du framework est https://github.com/Housseinhaj/framework-projets-ia. Aide-moi à récupérer ses fichiers dans un nouveau dossier sur mon ordinateur. Demande-moi où le créer. Ouvre ensuite ce dossier, confirme que tu vois `AGENTS.md` et `.agents/skills/start/SKILL.md`, puis guide-moi une étape à la fois. Je débute. Propose un plan avant toute modification.
 
 Si l’assistant ne peut pas lire le dossier, il doit te le dire. Il ne faut pas lui demander de prétendre qu’il l’a lu.
 
@@ -42,6 +44,10 @@ Le guide te demande si tu pars d’une idée neuve, d’un projet existant, d’
 
 L’assistant doit proposer un plan avant de modifier le projet. Tu gardes la décision pour les coûts, les données, la sécurité et les actions qui demandent ton autorisation. Les services payants ne sont jamais activés sans ton accord.
 
-**Tu reprends un projet existant ?** Ouvre le dossier de ce projet dans l’assistant, puis lance `start`. Le Skill `init` sert à examiner le projet et préparer ses consignes lorsque `CLAUDE.md` ou `AGENTS.md` manque ; il ne doit pas écraser les fichiers existants.
+**Tu reprends un projet existant ?** Ouvre dans l’assistant le dossier du framework **et** celui du projet à reprendre. Demande-lui de confirmer qu’il voit les deux, puis de lire `.agents/skills/start/SKILL.md` et `parcours/REPRISE-EXISTANT.md` dans le framework. Lance ensuite `start` ou utilise la phrase de secours ci-dessus. Commence par un inventaire en lecture seule. Le guide de [reprise d’un projet existant](parcours/REPRISE-EXISTANT.md) explique les étapes et le Skill `init`.
+
+**Projet déjà outillé ?** Demande un premier contrôle en lecture seule des consignes (`AGENTS.md` / `CLAUDE.md`), du README, des tests et de l’état Git. Attends un résumé des fichiers examinés, des contrôles réellement lancés, des résultats et des inconnues. Ne demande aucune modification avant le plan.
+
+**Tu veux aller plus vite ?** Après le démarrage, dis : « Je préfère le mode express ; garde les contrôles essentiels et explique les décisions qui ont un impact. »
 
 **Tu veux comprendre la suite ?** Le [parcours universel](PARCOURS-UNIVERSEL.md) décrit les étapes d’un projet. L’assistant te dirige vers les autres guides seulement quand ils sont utiles.

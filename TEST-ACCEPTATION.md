@@ -1,4 +1,4 @@
-# Essai technique du parcours — 28 novembre 2026
+# Essai technique du parcours - 28 novembre 2026
 
 **Cas fictif :** Atelier Lune, petite page personnelle de réparation de vélos. Aucun compte, donnée collectée, achat, publication ou client réel.
 
@@ -16,7 +16,7 @@
 
 **Critère encore ouvert :** l'essai personnel de Moussa et la découverte effective de `/start` dans son assistant. Le parcours ne sera déclaré pleinement validé qu'après son retour. Les essais Playwright multi-navigateurs antérieurs ont été bloqués au lancement de ces navigateurs dans l'environnement de test ; ils ne sont pas comptés comme passés.
 
-## Vérifications supplémentaires — 28 novembre 2026
+## Vérifications supplémentaires - 28 novembre 2026
 
 Les contradictions entre les guides et le Skill `start` ont été corrigées : la question initiale figure maintenant dans le Skill, qui propose les deux modes de `MODES.md` et attend une confirmation avant de noter le choix comme décidé. La copie Claude des Skills est contrôlée contre la source `.agents/skills` ; l'exception `init` correspond à la commande native de Claude Code.
 
@@ -26,7 +26,7 @@ Cinq copies temporaires isolées ont ensuite été créées pour vérifier la pr
 
 La grille [ESSAI-DEBUTANT.md](ESSAI-DEBUTANT.md) prépare l'essai personnel de Moussa. Son résultat doit être ajouté ici après l'essai, sans remplacer un « non vérifié » par une réussite supposée.
 
-## Contrôle local Gitleaks isolé — 29 novembre 2026
+## Contrôle local Gitleaks isolé - 29 novembre 2026
 
 Le binaire officiel Gitleaks 8.30.1 a été téléchargé hors du dépôt et son archive macOS x64 validée avec l'empreinte publiée par le projet. Dans deux dépôts Git temporaires supprimés après l'essai, un motif de jeton synthétique a été détecté dans un ancien commit même après suppression du fichier ; sa valeur était absente de `stdout` et `stderr`. Un dépôt distinct sans secret a réussi. Les rapports temporaires ont été supprimés. Aucun faux secret n'a été écrit dans le dépôt du framework.
 
@@ -34,7 +34,7 @@ La première CI de scanner, sur Ubuntu, a réussi sur le commit `8c3b82d` : [sca
 
 Ces runners vérifient trois familles d'environnements de bureau. Ils ne sont pas un essai direct sur un téléphone Android ou iOS ; le guide explique comment poursuivre depuis une interface mobile quand l'exécution locale n'est pas disponible.
 
-## Essai navigateur distant — 28 novembre 2026
+## Essai navigateur distant - 28 novembre 2026
 
 Le [run GitHub Actions 46175826165](https://github.com/Housseinhaj/framework-projets-ia/actions/runs/46175826165), sur le commit `9468ae5060aefee7649c8aa2f5618676593533b8`, a créé une copie neuve pour chaque essai et servi l'exemple `Atelier Lune` localement sur le runner Ubuntu 24.04. Playwright 1.55.0 a exécuté **6 tests sur 6 avec succès** : Chromium, Firefox et WebKit, chacun en ordinateur (1280 × 800) et mobile (390 × 844). Aucun test n'a été ignoré ou classé instable.
 

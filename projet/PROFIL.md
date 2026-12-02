@@ -1,4 +1,4 @@
-# Profil du projet — à remplir pour chaque mission
+# Profil du projet - à remplir pour chaque mission
 
 ## Identité
 

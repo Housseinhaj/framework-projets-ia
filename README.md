@@ -2,31 +2,27 @@
 
 Un guide en français pour créer ou reprendre un site, une application privée ou professionnelle, un tableau de bord ou une automatisation avec un assistant IA. Il fournit une méthode et des Skills ; il ne crée pas une application à lui seul.
 
-Créé par **Moussa EL HAGE** — concepteur de solutions numériques avec l’IA.
+Créé par **Moussa El Hage** - concepteur de solutions numériques avec l’IA.
 
 ## Commencer
 
 Tu n’as pas besoin de savoir programmer. **Un ordinateur est recommandé** pour ouvrir les fichiers et créer une application.
 
-### 1. Crée ta copie GitHub
+### Commence en 3 étapes
 
-[**Créer ma copie du framework**](https://github.com/Housseinhaj/framework-projets-ia/generate)
+Tu n’as pas besoin de compte GitHub ni de terminal pour essayer le framework. Il te faut une application d’assistant IA qui peut ouvrir un dossier sur ton appareil.
 
-Connecte-toi à GitHub, choisis un nom, puis clique **Create repository**. Tu peux garder ta copie privée. [Crée un compte GitHub gratuit](https://github.com/signup) si tu n’en as pas. Sans compte, tu peux [télécharger le framework en ZIP](https://github.com/Housseinhaj/framework-projets-ia/archive/refs/heads/main.zip), mais tu n’auras pas de dépôt personnel.
+1. **Récupère les fichiers.** Sans compte GitHub, [télécharge le ZIP](https://github.com/Housseinhaj/framework-projets-ia/archive/refs/heads/main.zip). Avec un compte, tu peux [créer ta copie GitHub](https://github.com/Housseinhaj/framework-projets-ia/generate) - connecte-toi, donne un nom au dépôt et clique **Create repository**. La copie en ligne ne s’ouvre pas automatiquement dans l’assistant.
+2. **Ouvre le dossier dans l’assistant IA.** Après téléchargement, ouvre le ZIP pour obtenir le dossier. Dans l’application IA, choisis **Ouvrir un dossier / Ouvrir un projet** et sélectionne ce dossier. Si tu as créé une copie GitHub, tu peux aussi demander à un assistant qui a accès à ton ordinateur de récupérer le dépôt public et de créer le dossier pour toi, ou connecter GitHub dans un assistant qui propose cette option et sélectionner ta copie. Le guide [Commencer ici](COMMENCER-ICI.md) donne les phrases à utiliser.
+3. **Dans la conversation de l’assistant**, colle :
 
-### 2. Ouvre ta copie dans un assistant IA
+   > Lis `AGENTS.md` et `.agents/skills/start/SKILL.md`. Dis-moi si tu vois ces fichiers. Puis guide-moi une étape à la fois. Je débute. Propose un petit plan avant toute modification.
 
-Créer la copie ne l’ouvre pas automatiquement dans ton assistant. Soit tu connectes GitHub dans un assistant qui le permet et tu sélectionnes ton nouveau dépôt, soit tu cliques **Code → Download ZIP**, tu décompresses le fichier, puis tu ouvres ce dossier dans l’assistant. Le guide [COMMENCER-ICI.md](COMMENCER-ICI.md) montre comment faire selon l’outil.
+Si l’assistant ne voit pas le dossier, demande-lui de t’aider à l’ouvrir depuis l’application. Il ne peut lire ni modifier un dossier qui ne lui est pas ouvert ou auquel tu ne lui as pas donné accès. Le framework est gratuit ; vérifie le prix de l’assistant avant de poursuivre.
 
-### 3. Lance le guide dans la conversation
+**Premier mini-plan attendu - Atelier Lune :** comprendre le besoin, proposer une petite page d’accueil, vérifier le plan avec toi. Pour cet essai, aucun achat, aucune connexion de compte et aucune publication.
 
-Une fois le projet ouvert dans l’assistant, lance le Skill `start` depuis sa liste de Skills ou utilise le raccourci indiqué dans [COMMENCER-ICI.md](COMMENCER-ICI.md). Si aucun raccourci ne marche, colle ce message dans la conversation :
-
-> Lis `AGENTS.md` et `.agents/skills/start/SKILL.md`. Confirme que tu vois ces fichiers, puis guide-moi une étape à la fois. Je débute. Explique les mots techniques simplement et propose-moi un plan avant toute modification.
-
-L’assistant doit pouvoir lire le dossier du framework. Si tu ne sais pas comment l’ouvrir, suis le guide [Commencer ici](COMMENCER-ICI.md). Le framework est gratuit ; certains assistants et services peuvent être payants. Vérifie les coûts avant d’activer un service.
-
-La copie de départ contient déjà les consignes et le Skill `start` : tu n’as pas à installer un Skill séparément. Selon l’assistant, le raccourci peut varier ou ne pas être disponible ; le message ci-dessus est la solution de secours. Pour une copie locale avancée, le script `scripts/nouveau_projet.py` reste disponible et nécessite un terminal.
+La copie de départ contient déjà les consignes et le Skill `start` : tu n’as pas à installer de Skill séparément. Les raccourcis changent selon l’application ; la phrase ci-dessus fonctionne comme demande en langage courant. Pour le [mode express](MODES.md), indique-le à l’assistant après le démarrage. Pour reprendre un projet déjà outillé, suis le cadre court plus bas dans [Commencer ici](COMMENCER-ICI.md). Le script `scripts/nouveau_projet.py` est une option avancée qui nécessite un terminal.
 
 ## Faire un retour
 

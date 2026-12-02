@@ -42,7 +42,7 @@ def main() -> int:
         encoding="utf-8",
     )
     (destination / "PROGRESSION.md").write_text(
-        "# Progression personnelle\n\n| Date | Compétence | Niveau 0–3 | Preuve | Prochaine pratique |\n"
+        "# Progression personnelle\n\n| Date | Compétence | Niveau 0-3 | Preuve | Prochaine pratique |\n"
         "|---|---|---:|---|---|\n",
         encoding="utf-8",
     )

@@ -30,7 +30,7 @@ Repères de vérification de départ (à élargir selon le projet) :
 
 | Vue | Largeur de référence | Contrôles utiles |
 |---|---:|---|
-| Petit écran de téléphone | 320–390 px | Texte lisible, boutons tactiles, formulaire utilisable, aucun défilement horizontal. |
+| Petit écran de téléphone | 320-390 px | Texte lisible, boutons tactiles, formulaire utilisable, aucun défilement horizontal. |
 | Tablette ou petit ordinateur | 768 px | Navigation et colonnes adaptées, contenu ni tassé ni étiré. |
 | Ordinateur large | 1280 px et plus | Hiérarchie, largeur de lecture, menus et espaces vérifiés. |
 

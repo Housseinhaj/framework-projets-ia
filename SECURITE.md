@@ -29,7 +29,7 @@ Une action se classe selon ce qu'elle peut causer, pas seulement selon qu'on peu
 
 ### Format d'alerte
 
-> **À décider avant cette action** — Elle peut [conséquence]. Elle toucherait [service, données, accès ou coût]. Option sans action : [alternative]. Si un coût s'applique : [montant vérifié ou « inconnu » + source/date]. Dis-moi explicitement si tu autorises cette action.
+> **À décider avant cette action** - Elle peut [conséquence]. Elle toucherait [service, données, accès ou coût]. Option sans action : [alternative]. Si un coût s'applique : [montant vérifié ou « inconnu » + source/date]. Dis-moi explicitement si tu autorises cette action.
 
 Une phrase d'accord dans la conversation documente une décision, mais ne bloque pas techniquement un outil. Quand le produit permet un contrôle natif d'autorisation, configure-le au minimum nécessaire. Si le contrôle n'existe pas, arrêter avant l'action et demander l'intervention humaine requise.
 

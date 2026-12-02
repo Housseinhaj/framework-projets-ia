@@ -1,4 +1,4 @@
-# Préparation de facturation — brouillon
+# Préparation de facturation - brouillon
 
 Ce fichier n'est ni une facture émise ni un modèle juridique universel. Les données identifiantes réelles peuvent être tenues dans `private/`.
 
