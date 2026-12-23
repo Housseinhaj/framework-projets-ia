@@ -8,7 +8,7 @@ Le point de départ peut être un dépôt GitHub, un dossier local, un export de
    Si le projet ne contient pas de `CLAUDE.md`, utiliser `/init` **dans Claude Code** à la racine après cet inventaire. La commande native crée une première description technique du projet. Relire le fichier, compléter le but du produit, le public, les usages et les consignes récurrentes ; vérifier les commandes de test avant de les y inscrire. Dans Codex ou OpenCode, appliquer le Skill `init` pour préparer `AGENTS.md` et, si Claude Code sera utilisé, un adaptateur `CLAUDE.md`. Si les fichiers existent déjà, les améliorer sans les écraser.
 4. Reproduire un parcours principal dans un environnement de test ; distinguer fonctionnement observé et supposé.
 5. Cartographier données, intégrations et risques de migration. Préparer sauvegarde et retour arrière avant toute modification.
-6. Reconstituer `projet/PROFIL.md` et `projet/DECISIONS.md` avec les inconnues explicitement marquées.
+6. Reconstituer `projet/PROFIL.md` et `projet/DECISIONS.md` **dans le dossier du projet existant, jamais dans le framework**, avec les inconnues explicitement marquées. Pour créer les fiches manquantes sans rien écraser : `python scripts/preparer_fiches.py <dossier du projet>`, lancé depuis le framework.
 7. Prioriser correction urgente, stabilisation et évolution. Faire confirmer le périmètre et le coût avant un changement.
 
 Ne pas remplacer une application entière simplement parce qu'elle est ancienne. Comparer réparation, mise à jour progressive et refonte selon preuve, risque et coût.

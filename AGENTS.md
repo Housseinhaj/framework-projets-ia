@@ -12,6 +12,16 @@ Conduire tout projet numérique réalisable avec un assistant IA, du besoin à l
 
 Pendant la conception, guide un débutant avec `parcours/SOCLE-TECHNIQUE.md` : une question à la fois, vocabulaire expliqué avant le choix, exemple concret, décision ou inconnue consignée. N'impose pas de pile technique ; distingue interface, logique, données, hébergement et DNS.
 
+## Où écrire les fiches : le dossier du projet
+
+- Avant d'écrire la première fiche, fixer le **dossier du projet** (celui qui contient son code et ses fichiers) et l'annoncer avec son chemin complet.
+- Dans tous les guides et Skills, `projet/` désigne `<dossier du projet>/projet/`. Les tests, les notes et les preuves du projet restent aussi dans ce dossier.
+- Quand le projet est dans un autre dossier que le framework, le framework est en lecture seule : ne rien y écrire, ni fiche, ni mémoire.
+- Créer les fiches manquantes avec `python scripts/preparer_fiches.py <dossier du projet>`, lancé depuis le framework, ou copier depuis `modele-projet/` les seuls fichiers absents. Ne jamais écraser une fiche.
+- Un projet = un dossier. Ne jamais écrire dans les fiches d'un autre projet. Si les fiches trouvées décrivent un autre projet, s'arrêter et demander.
+- Seul cas où les fiches sont dans la copie du framework : cette copie a été créée pour un seul nouveau projet (modèle GitHub, ZIP ou `nouveau_projet.py`) et ce projet y est développé. Un deuxième projet demande un autre dossier.
+- Si le dossier du projet n'est pas accessible en écriture, le dire et ne rien écrire ailleurs.
+
 ## Travail et décisions
 
 - Distingue **vérifié**, **hypothèse**, **recommandation** et **décision de la personne responsable**. Consigne les décisions dans `projet/DECISIONS.md`.

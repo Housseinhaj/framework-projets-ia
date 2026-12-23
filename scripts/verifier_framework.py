@@ -52,6 +52,7 @@ REQUIRED = (
     "exemples/N8N-DEMANDES.md",
     "exemples/REPRISE-SITE.md",
     "scripts/nouveau_projet.py",
+    "scripts/preparer_fiches.py",
     "scripts/scan_secrets_ci.py",
 )
 

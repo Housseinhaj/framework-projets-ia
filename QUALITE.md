@@ -18,6 +18,7 @@ Pour le mode opératoire des essais navigateur, Playwright et Lighthouse, lire `
 ## Avant recette
 
 - Parcours principal, erreurs et cas limites testés.
+- Chaque défaut corrigé a une cause écrite et un test qui échouait avant la correction et passe après ; obligatoire pour la connexion, les droits, les données (dont tout calcul sur des quantités), les notes et les paiements.
 - Interface web responsive vérifiée par défaut sur une vue téléphone étroite, une vue intermédiaire/tablette et une vue ordinateur large ; aucun système d'exploitation unique n'est imposé.
 - Interactions principales utilisables au toucher et au clavier ; lecteurs d'écran vérifiés lorsque pertinents.
 - Performance, accessibilité, contenu et référencement vérifiés selon le type de site.

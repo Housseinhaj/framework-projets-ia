@@ -17,7 +17,7 @@ Ce chemin sert à créer ou reprendre un site, une application web, un outil int
 | Reprendre | « Applique `close`, puis `prime` à la séance suivante. » | État, décisions et prochaine action à jour. | Décider du lot suivant. |
 | Livrer, si prévu | « Prépare la recette, les accès, le guide et le transfert. » | Livrable exploitable et accord explicite avant production ou envoi. | Valider publication et transmission. |
 
-Pour un **projet existant**, commencer par l'inventaire et `init` si les instructions manquent ; ne jamais recopier le modèle sur le code existant. Pour une **idée floue**, `brainstorm` aide avant le plan. Pour une **évolution**, `prime` puis `evoluer` créent le prochain lot sans recommencer le projet.
+Pour un **projet existant**, commencer par l'inventaire et `init` si les instructions manquent ; créer les fiches manquantes dans le dossier de ce projet, sans toucher au code ni écraser un fichier (voir `AGENTS.md`). Pour une **idée floue**, `brainstorm` aide avant le plan. Pour une **évolution**, `prime` puis `evoluer` créent le prochain lot sans recommencer le projet.
 
 ## Choisir les couches sans les imposer
 

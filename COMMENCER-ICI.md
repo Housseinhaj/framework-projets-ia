@@ -46,6 +46,8 @@ L’assistant doit proposer un plan avant de modifier le projet. Tu gardes la d�
 
 **Tu reprends un projet existant ?** Ouvre dans l’assistant le dossier du framework **et** celui du projet à reprendre. Demande-lui de confirmer les deux chemins et de lire `.agents/skills/start/SKILL.md` et `parcours/REPRISE-EXISTANT.md` dans le framework. Puis demande : « Fais seulement un inventaire en lecture seule du projet existant. Ne modifie aucun fichier. » Si l’application n’accepte qu’un dossier, ajoute le framework comme contexte ou joins ces deux fichiers. Le guide de [reprise d’un projet existant](parcours/REPRISE-EXISTANT.md) explique les étapes et le Skill `init`.
 
+Les fiches de ce projet sont écrites dans **son** dossier (`projet/`), jamais dans celui du framework. Deux projets ont donc deux dossiers de fiches.
+
 **Projet déjà outillé ?** Demande un premier contrôle en lecture seule des consignes (`AGENTS.md` / `CLAUDE.md`), du README, des tests et de l’état Git. Attends un résumé des fichiers examinés, des contrôles réellement lancés, des résultats et des inconnues. Ne demande aucune modification avant le plan.
 
 **Tu veux aller plus vite ?** Après le démarrage, dis : « Je préfère le mode express ; garde les contrôles essentiels et explique les décisions qui ont un impact. »

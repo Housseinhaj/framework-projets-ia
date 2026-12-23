@@ -9,4 +9,6 @@ Appliquer `MODE-GUIDE.md` : situer l'étape, expliquer les mots nouveaux et donn
 
 Lire `projet/PROFIL.md`, `projet/BRIEF.md`, `projet/STATUT.md`, les décisions et l'état réel des fichiers. Pour un projet existant, lire aussi `parcours/REPRISE-EXISTANT.md`. Écrire **un lot à la fois** dans `projet/PLAN.md` : résultat visible, tâches petites, critère « Fait quand », preuve attendue, dépendance, risque et retour arrière. Un plan plus long peut être rangé dans `projet/plans/` avec un lien depuis le plan actif.
 
+Pour un défaut, reproduire et trouver la cause racine avant d'écrire le lot (section « Corriger un défaut » du Skill `execution`) ; le test avant correction figure dans les tâches et les preuves du lot.
+
 Marquer les choix techniques, les données, les coûts et les permissions encore ouverts. Ne pas transformer une recommandation en décision de la personne responsable du projet. Proposer `challenge` seulement si l'incertitude, le coût ou le risque justifie cette revue supplémentaire, puis `validation` pour relire le plan. Ne pas construire pendant la planification.
